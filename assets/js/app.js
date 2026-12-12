@@ -17,6 +17,12 @@ const compareBar = document.querySelector("#compare-bar");
 const compareCount = document.querySelector("#compare-count");
 const compareDialog = document.querySelector("#compare-dialog");
 const compareGrid = document.querySelector("#compare-grid");
+const seoulDateFormatter = new Intl.DateTimeFormat("en-US", {
+  timeZone: "Asia/Seoul",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
 
 async function loadJson(path) {
   const response = await fetch(path, { cache: "no-store" });
@@ -32,6 +38,24 @@ function escapeHtml(value = "") {
 
 function allModels() {
   return state.brands.flatMap((brand) => (brand.models || []).map((model) => ({ ...model, brandName: brand.name })));
+}
+
+function updateTimestamp(model) {
+  const timestamp = Date.parse(model.collectedAt || model.updatedAt || model.date || "");
+  return Number.isNaN(timestamp) ? 0 : timestamp;
+}
+
+function todayInSeoul() {
+  const date = seoulDateFormatter.formatToParts(new Date()).reduce((parts, part) => {
+    if (part.type !== "literal") parts[part.type] = part.value;
+    return parts;
+  }, {});
+  return `${date.year}-${date.month}-${date.day}`;
+}
+
+function isAddedToday(model, today) {
+  if (!model.collectedAt) return false;
+  return model.collectedAt.slice(0, 10) === today;
 }
 
 function renderBrandStrip() {
@@ -96,13 +120,14 @@ function matches(model) {
   return searchable.includes(state.query.toLowerCase());
 }
 
-function cardTemplate(model) {
+function cardTemplate(model, today) {
   const photo = model.photos?.[0];
   const swatches = (model.swatches || []).map((swatch) =>
     `<span class="swatch" title="${escapeHtml(swatch.name)}" style="background:${escapeHtml(swatch.color)}"></span>`
   ).join("");
   const isScrapped = state.scraps.has(model.id);
   const isCompared = state.compares.has(model.id);
+  const addedToday = isAddedToday(model, today);
   return `
     <article class="model-card">
       <div class="card-photo">
@@ -116,7 +141,10 @@ function cardTemplate(model) {
       <div class="card-body">
         <div class="card-meta"><span>${escapeHtml(model.brandName || model.brandId)}</span><span>·</span><span>${escapeHtml(model.category)}</span></div>
         <h2>${escapeHtml(model.name)}</h2>
-        <div class="card-date">${escapeHtml(model.date || model.collectedAt || "")}</div>
+        <div class="card-date">
+          <span>${escapeHtml(model.date || model.collectedAt || "")}</span>
+          ${addedToday ? '<span class="today-badge">오늘 추가</span>' : ""}
+        </div>
         <p class="cmf-short">${escapeHtml(model.cmfShort || "")}</p>
         <div class="swatches">${swatches}</div>
         ${model.sourceUrl ? `<a class="card-link" href="${escapeHtml(model.sourceUrl)}" target="_blank" rel="noopener">원문 보도자료 ↗</a>` : ""}
@@ -126,7 +154,7 @@ function cardTemplate(model) {
 }
 
 function renderModels() {
-  const models = allModels().filter(matches);
+  const models = allModels().filter(matches).sort((a, b) => updateTimestamp(b) - updateTimestamp(a));
   if (!models.length) {
     grid.innerHTML = `
       <div class="empty">
@@ -135,7 +163,8 @@ function renderModels() {
       </div>`;
     return;
   }
-  grid.innerHTML = models.map(cardTemplate).join("");
+  const today = todayInSeoul();
+  grid.innerHTML = models.map((model) => cardTemplate(model, today)).join("");
 
   grid.querySelectorAll(".scrap").forEach((button) => button.addEventListener("click", () => {
     const id = button.dataset.id;

@@ -180,7 +180,15 @@ main { max-width: 1180px; margin: 0 auto; padding: 18px 16px 96px; }
 .card-body { padding: 14px; }
 .card-meta { display: flex; gap: 6px; color: var(--muted); font: 10px JetBrains Mono, monospace; text-transform: uppercase; }
 .card-body h2 { margin: 8px 0 4px; font-size: 18px; }
-.card-date { color: var(--muted); font: 11px JetBrains Mono, monospace; }
+.card-date { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--muted); font: 11px JetBrains Mono, monospace; }
+.today-badge {
+  flex: 0 0 auto;
+  padding: 3px 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  color: var(--accent);
+  font: 600 10px/1.2 Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+}
 .cmf-short { min-height: 40px; margin: 10px 0; font-size: 13px; line-height: 1.5; }
 .swatches { display: flex; gap: 6px; }
 .swatch {
