@@ -1,10 +1,80 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-12T03:10:39Z",
   "brands": [
     {
       "id": "all",
       "name": "전체",
       "type": "virtual"
+    },
+    {
+      "id": "brief-2026-12",
+      "name": "아침 브리핑 (12월)",
+      "file": "data/brief/2026-12.json"
+    },
+    {
+      "id": "mitsubishi",
+      "name": "미쓰비시",
+      "file": "data/brands/mitsubishi.json"
+    },
+    {
+      "id": "nissan",
+      "name": "닛산",
+      "file": "data/brands/nissan.json"
+    },
+    {
+      "id": "honda",
+      "name": "혼다",
+      "file": "data/brands/honda.json"
+    },
+    {
+      "id": "suzuki",
+      "name": "스즈키",
+      "file": "data/brands/suzuki.json"
+    },
+    {
+      "id": "toyota",
+      "name": "도요타",
+      "file": "data/brands/toyota.json"
+    },
+    {
+      "id": "hyundai",
+      "name": "현대",
+      "file": "data/brands/hyundai.json"
+    },
+    {
+      "id": "genesis",
+      "name": "제네시스",
+      "file": "data/brands/genesis.json"
+    },
+    {
+      "id": "kia",
+      "name": "기아",
+      "file": "data/brands/kia.json"
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "file": "data/brands/bmw.json"
+    },
+    {
+      "id": "mercedes",
+      "name": "벤츠",
+      "file": "data/brands/mercedes.json"
+    },
+    {
+      "id": "audi",
+      "name": "아우디",
+      "file": "data/brands/audi.json"
+    },
+    {
+      "id": "china-ev",
+      "name": "중국 브랜드",
+      "file": "data/brands/china-ev.json"
+    },
+    {
+      "id": "global-others",
+      "name": "렉서스·유럽",
+      "file": "data/brands/global-others.json"
     }
   ]
 }

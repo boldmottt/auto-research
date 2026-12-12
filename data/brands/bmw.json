@@ -1,0 +1,114 @@
+{
+  "id": "bmw",
+  "name": "BMW",
+  "en": "BMW NEUE KLASSE",
+  "dna": {
+    "tag": "2025–2026 Neue Klasse · CMF",
+    "pillars": [
+      {
+        "k": "Panoramic iDrive",
+        "v": "앞유리 하단 43인치 파노라마 프로젝션"
+      },
+      {
+        "k": "Backlit Textile",
+        "v": "플로팅 패브릭 대시보드 + 은은한 백라이팅"
+      },
+      {
+        "k": "Mono-Material",
+        "v": "플라스틱 트림 축소 · Veganza 비건 시트"
+      }
+    ],
+    "summary": "BMW는 2025년 9월 공개한 첫 노이에 클라쎄 양산형 뉴 iX3를 기점으로, 계기판을 없앤 43인치 파노라믹 iDrive와 백라이팅 패브릭 대시보드, 플라스틱 트림을 대폭 줄인 Veganza·M PerformTex 모노머티리얼 CMF로 전환하고 있습니다."
+  },
+  "models": [
+    {
+      "id": "bmw-ix3-2026",
+      "brandId": "bmw",
+      "photos": [
+        {
+          "src": "images/brands/bmw/bmw-ix3-2026-1.webp",
+          "tag": "외관",
+          "label": "2026 BMW iX3 50 xDrive · 수직형 키드니 & 라이트 시그니처"
+        },
+        {
+          "src": "images/brands/bmw/bmw-ix3-2026-2.webp",
+          "tag": "실내",
+          "label": "43인치 파노라믹 iDrive & 백라이팅 패브릭 대시보드"
+        }
+      ],
+      "name": "BMW iX3 (노이에 클라쎄 첫 양산형)",
+      "en": "NEUE KLASSE SAV · 2025.09 공개 / 2026 출시",
+      "category": "suv",
+      "date": "2026 출시",
+      "badge": "노이에 클라쎄",
+      "concept": "크롬을 대체한 수평 라이트 시그니처 · 패브릭 랩핑 인스트루먼트 패널",
+      "news": "2025년 9월 공개, 2026년 글로벌 출시(Cd 0.24). 크롬 몰딩을 없애고 수직 키드니 그릴과 수평 라이트 시그니처로 대체했으며, 실내는 43인치 전면 유리 하단 프로젝션과 패브릭 대시보드·Veganza 비건 가죽을 적용.",
+      "swatches": [
+        {
+          "name": "디지털 화이트 바이컬러 (Veganza)",
+          "color": "#ECEEEB"
+        },
+        {
+          "name": "카스타네아 브라운 바이컬러",
+          "color": "#7C4D3B"
+        },
+        {
+          "name": "M 퍼폼텍스 × 블랙 패브릭",
+          "color": "#23272E"
+        }
+      ],
+      "cmfShort": "크롬리스 라이트 그릴 + 패브릭 백라이팅 대시보드 + 플라스틱 최소화 Veganza 시트",
+      "exterior": [
+        "히든 윈도우 실(Hidden Seals)로 유리와 차체가 매끈하게 이어지는 모놀리식 측면",
+        "크롬 대신 수평 LED 라이트 시그니처와 차체 색 휠 아치"
+      ],
+      "interior": [
+        "앞유리 하단 전체 43인치 BMW 파노라믹 iDrive & 평행사변형 센터 디스플레이",
+        "플로팅 대시보드와 도어 트림을 감싸는 따뜻한 백라이팅 패브릭"
+      ],
+      "surface": [
+        "<strong>탈(脫)크롬 · 탈플라스틱:</strong> 외장 크롬 트림을 조명으로 대체하고, 시트 하단·측면 플라스틱 트림을 크게 줄여 모던 리빙 감성 강화"
+      ],
+      "meetingPoint": "유럽 프리미엄 OEM의 크롬리스 외장, 패브릭 백라이팅 IP, 비건 가죽(Veganza) 전환 방향을 가장 선명하게 보여주는 벤치마크."
+    },
+    {
+      "id": "bmw-x5-2027",
+      "brandId": "bmw",
+      "photos": [
+        {
+          "src": "images/brands/bmw/brief_bmwx5_1.jpg",
+          "tag": "외관",
+          "label": "2027 BMW X5 풀체인지 · 노이에 클라쎄 X페이스 & 히든 도어캐치"
+        }
+      ],
+      "name": "BMW X5 (2027 풀체인지 · 노이에 클라쎄)",
+      "en": "ALL-NEW BMW X5 · 2027",
+      "category": "suv",
+      "date": "2026.12 포착",
+      "badge": "브리핑 연동",
+      "concept": "노이에 클라쎄 X페이스 수직 키드니 · 전동 플러시 도어캐치 & 파노라믹 iDrive",
+      "news": "아침 브리핑(12/8)에 소개된 차세대 X5. iX3와 패밀리룩을 이루는 수직형 키드니 그릴과 전자식 히든 도어캐치, 앞유리 하단 파노라믹 디스플레이 적용 예정.",
+      "swatches": [
+        {
+          "name": "프로즌 퓨어 그레이",
+          "color": "#6E7378"
+        },
+        {
+          "name": "아틀라스 그레이 베간자",
+          "color": "#CBD5E1"
+        }
+      ],
+      "cmfShort": "수직형 일루미네이티드 키드니 + 히든 플러시 도어 + 파노라믹 iDrive",
+      "exterior": [
+        "벨트라인 상단 히든 도어캐치로 매끈한 측면 캐릭터 라인 구현"
+      ],
+      "interior": [
+        "파노라믹 iDrive 및 모노머티리얼 패브릭·비건 가죽 트림 확대"
+      ],
+      "surface": [
+        "<strong>노이에 클라쎄 대형 SUV 확장:</strong> iX3에서 시작된 크롬리스·패브릭 백라이팅 CMF의 대형급 적용"
+      ],
+      "meetingPoint": "아침 브리핑 연계 — BMW 주력 대형 SUV의 세대교체 CMF."
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "mitsubishi",
+  "name": "미쓰비시",
+  "en": "MITSUBISHI MOTORS",
+  "dna": {
+    "tag": "2025–2026 디자인 DNA",
+    "pillars": [
+      {
+        "k": "Kaku (확신)",
+        "v": "신뢰감과 견고한 스탠스 · Dynamic Shield 진화"
+      },
+      {
+        "k": "Tan (역동)",
+        "v": "애슬레틱한 펜더와 입체적 볼륨감"
+      },
+      {
+        "k": "Jun (보편)",
+        "v": "유행을 타지 않는 기능적 조형 · Horizontal Axis"
+      }
+    ],
+    "summary": "최근 아세안·글로벌 전략차(데스티네이터·엑스포스)와 신형 플래그십 파제로를 통해 외장 Dynamic Shield의 입체화(아크릴 레이어드 그릴)와 내장 Horizontal Axis + 전통공예·패브릭·다색 앰비언트 등 감성 CMF를 강하게 밀고 있습니다."
+  },
+  "models": [
+    {
+      "id": "pajero-2026",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/pajero_1.jpg",
+          "tag": "외관",
+          "label": "아머 카퍼 메탈릭 · 신형 Dynamic Shield 전면"
+        },
+        {
+          "src": "images/brands/mitsubishi/pajero_4.jpg",
+          "tag": "실내",
+          "label": "14.3인치 모놀리식 디스플레이 · 키메코미 스티치 IP"
+        }
+      ],
+      "name": "신형 파제로 (All-New Pajero)",
+      "en": "FLAGSHIP CROSS-COUNTRY SUV",
+      "category": "suv",
+      "date": "2026.12 출시",
+      "badge": "최신 플래그십",
+      "concept": "1세대 수평형 IP 계승 + 모놀리식 14.3인치 듀얼 디스플레이",
+      "news": "2026년 9월 2일 세계 최초 공개 후 10월 1일 일본 사전계약 5,500대 돌파, 12월 17일 일본 정식 출시(태국 생산 → 일본·호주 → 2027년 100여 개국).",
+      "swatches": [
+        {
+          "name": "카멜 & 블랙 세미아닐린 가죽",
+          "color": "#9B6B43"
+        },
+        {
+          "name": "키메코미 스티치 소프트트림",
+          "color": "#2B2D30"
+        },
+        {
+          "name": "모놀리식 글래스 패널",
+          "color": "#111418"
+        }
+      ],
+      "cmfShort": "일본 전통 공예 ‘키메코미’ 영감 스티치 소프트터치 + 카멜/블랙 투톤 천연가죽",
+      "exterior": [
+        "정통 크로스컨트리 SUV 비례에 현대적 수평·직선 캐릭터 라인 결합",
+        "전·후면 도어 어쿠스틱 글래스 및 차음 설계로 플래그십 정숙성 강화"
+      ],
+      "interior": [
+        "오프로드 차체 자세 파악이 쉬운 Horizontal Axis 수평형 인스트루먼트 패널",
+        "14.3인치 듀얼 모놀리식 디스플레이: 과거 트리플 미터 계승 Multi Meter + 시간대별 16종 실시간 배경"
+      ],
+      "surface": [
+        "<strong>키메코미(Kimekomi) 공법 영감 스티치:</strong> 일본 전통 목공예 홈 끼우기 방식에서 착안한 정교한 스티칭과 소프트터치 소재를 IP 및 도어 트림에 적용해 깊이감 연출",
+        "<strong>투톤 세미아닐린 가죽(Super Exceed):</strong> 천연 소재 고유 톤을 살리면서 아웃도어 오염이 덜 티 나도록 카멜·블랙 조합 설계",
+        "<strong>전자식 시프트 레버 & 콘솔:</strong> 콤팩트한 전자식 변속기 주변 슬릭한 메탈·블랙 마감"
+      ],
+      "meetingPoint": "플래그십 SUV에서도 단순 우드/크롬 대신 전통 공예(키메코미) 모티브의 트림 접합·스티칭과 무광 소프트터치 조합을 적극 채택한 점이 핵심."
+    },
+    {
+      "id": "destinator-2025",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/destinator_1.jpg",
+          "tag": "외관",
+          "label": "Dynamic Shield · 투명 아크릴 허니콤 그릴"
+        },
+        {
+          "src": "images/brands/mitsubishi/destinator_6.jpg",
+          "tag": "CMF",
+          "label": "64색 앰비언트 라이트 · 모놀리식 디스플레이"
+        }
+      ],
+      "name": "데스티네이터 (Destinator)",
+      "en": "3-ROW MIDSIZE SUV",
+      "category": "suv",
+      "date": "2025.07 출시",
+      "badge": "아세안·글로벌 전략",
+      "concept": "Gravitas & Dynamism (중후한 존재감 + 역동성)",
+      "news": "2025년 7월 17일 인도네시아 최초 공개·출시. 엑스판더·엑스포스에 이은 3번째 글로벌 전략차로 아세안·중남미·중동 전개.",
+      "swatches": [
+        {
+          "name": "투명 아크릴 × 허니콤 그릴",
+          "color": "#39404A"
+        },
+        {
+          "name": "64색 앰비언트 LED 트림",
+          "color": "#4A7BFF"
+        },
+        {
+          "name": "소프트 프리미엄 랩핑 IP",
+          "color": "#2C2F33"
+        }
+      ],
+      "cmfShort": "투명 아크릴 레이어드 프론트 그릴 + 도어까지 이어지는 소프트 IP + 64색 앰비언트",
+      "exterior": [
+        "<strong>투명 아크릴 그릴:</strong> 투명 아크릴 표면 아래 허니콤 패턴 이너 그릴을 겹쳐 입체감·첨단감 극대화",
+        "<strong>Hexaguard Horizon:</strong> 파제로 스페어타이어에서 영감받은 리어 육각 조형"
+      ],
+      "interior": [
+        "7인승 3열 SUV · 전/후석 대화 편의를 위해 1열 시트 숄더를 슬림하게 조형",
+        "IP와 도어 트림이 매끄럽게 이어지는 수평 확장형 구조 + 파노라마 선루프(SDA 5% 단위 제어)"
+      ],
+      "surface": [
+        "<strong>아크릴 이중 레이어 표면장식:</strong> 외장 그릴에 투명 아크릴 커버 + 내부 패턴 조합으로 깊이감 구현",
+        "<strong>64색 앰비언트 라이트(미쓰비시 최초):</strong> IP와 전·후석 도어 트림 내부에 매립된 간접 조명(고정/2초 순환/펄스 모드)",
+        "<strong>소프트 랩핑 연속 트림:</strong> 딱딱한 사출 플라스틱 노출을 줄이고 IP→도어 트림을 부드러운 프리미엄 소재로 연속 감쌈"
+      ],
+      "meetingPoint": "외장 아크릴 인서트 그릴과 내장 IP-도어 연속 랩핑 + 간접 조명(앰비언트) 결합 방식이 향후 양산차 표면장식 벤치마크 포인트."
+    },
+    {
+      "id": "elevance-2025",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/elevance_1.jpg",
+          "tag": "외관",
+          "label": "Luxe Adventurer · 심리스 쉘 실루엣"
+        },
+        {
+          "src": "images/brands/mitsubishi/elevance_4.jpg",
+          "tag": "실내",
+          "label": "심리스 쉘 성형 IP · 풀와이드 모니터 · 스티어링 LCD"
+        }
+      ],
+      "name": "엘리방스 컨셉트 (Elevance)",
+      "en": "ELECTRIFIED PHEV CONCEPT",
+      "category": "concept",
+      "date": "2025.10 공개",
+      "badge": "JMS 2025 컨셉",
+      "concept": "보호 구름(Cloud)처럼 감싸는 심리스 쉘 타입 캐빈",
+      "news": "2025년 10월 29일 재팬 모빌리티쇼(JMS) 공개. 쿼드 모터 4WD(S-AWC) + 탄소중립 연료 PHEV + AI Co-Driver 탑재.",
+      "swatches": [
+        {
+          "name": "심리스 쉘 몰딩 인테리어",
+          "color": "#D6D2C8"
+        },
+        {
+          "name": "풀와이드 IP 글래스 모니터",
+          "color": "#1C222B"
+        },
+        {
+          "name": "고급 가죽 크래들 시트",
+          "color": "#6E5A4F"
+        }
+      ],
+      "cmfShort": "IP-도어-플로어를 잇는 이음새 없는(Seamless) 쉘 성형 & 스티어링 내장 LCD",
+      "exterior": [
+        "매끄럽고 이음새 없는 미래형 크로스오버 실루엣과 차기 Dynamic Shield 비율",
+        "트레일러 글램핑(주방·샤워 전력 공급)을 상정한 대용량 PHEV 배터리"
+      ],
+      "interior": [
+        "스티어링 휠과 IP에 내장된 LCD를 통해 주행 모드·여행지를 제안하는 AI Co-Driver",
+        "운전석~조수석 전면을 가로지르는 풀와이드 모니터 + 사각지대 노면 투시 뷰"
+      ],
+      "surface": [
+        "<strong>심리스 쉘(Shell-type) 성형 구조:</strong> IP에서 도어 트림, 바닥 플로어까지 분할선(Parting Line)을 최소화한 일체형 몰딩 조형",
+        "<strong>캡슐형 고급 가죽 시트:</strong> 3열 6인승 독립 감성으로 장거리 이동 시 몸을 포근히 감싸는 볼스터 마감"
+      ],
+      "meetingPoint": "차세대 미쓰비시가 추구하는 파팅라인 최소화(심리스 쉘)와 디스플레이-트림 일체화 방향성 확인용."
+    },
+    {
+      "id": "eclipse-cross-ev-2025",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/eclipse_1.jpg",
+          "tag": "외관",
+          "label": "Smart Armor · 20인치 트라이앵글 휠"
+        },
+        {
+          "src": "images/brands/mitsubishi/eclipse_2.jpg",
+          "tag": "실내",
+          "label": "새틴 실버 액센트 · 다이아몬드 퀼팅 · 48색 앰비언트"
+        }
+      ],
+      "name": "신형 이클립스 크로스 EV",
+      "en": "ALL-NEW BEV (EUROPE)",
+      "category": "suv",
+      "date": "2025.09 공개",
+      "badge": "유럽 순수전기차",
+      "concept": "Sporty & Modern · 새틴 실버 & 다이아몬드 스티칭",
+      "news": "2025년 9월 18일 공개, 연말부터 유럽 순차 출시(르노 CMF-EV 플랫폼 기반, 87kWh 배터리 WLTP 약 600km).",
+      "swatches": [
+        {
+          "name": "수평 새틴 실버 액센트",
+          "color": "#BFC4CA"
+        },
+        {
+          "name": "다이아몬드 퀼팅 시트",
+          "color": "#282A2E"
+        },
+        {
+          "name": "전기변색(EC) 글래스 루프",
+          "color": "#7892A8"
+        }
+      ],
+      "cmfShort": "새틴 실버 메탈릭 가니시 + 48색 모드 연동 앰비언트 + 전기변색 글래스 루프",
+      "exterior": [
+        "진화된 Dynamic Shield 전면부와 공력 특화 컴팩트 BEV SUV 실루엣"
+      ],
+      "interior": [
+        "2열 5인승 실용 패키지 + Google Built-in 인포테인먼트"
+      ],
+      "surface": [
+        "<strong>수평 새틴 실버(Satin Silver) 액센트:</strong> 과한 유광 크롬 대신 은은한 무광 새틴 실버 가니시로 실내를 넓고 모던하게 랩핑",
+        "<strong>다이아몬드 패턴 스티칭:</strong> 시트 표면에 기하학적 퀼팅 스티치 적용",
+        "<strong>48색 주행모드 연동 앰비언트 & EC 글래스 루프:</strong> 버튼으로 투명/차광/분할 차광이 전환되는 전기변색 루프 채택"
+      ],
+      "meetingPoint": "유럽향 EV에서 유광 크롬을 배제하고 새틴 실버 메탈릭 페인트/증착 + 퀼팅 패턴으로 모던함을 살린 사례."
+    },
+    {
+      "id": "outlander-2025",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/outlander_1.jpg",
+          "tag": "외관",
+          "label": "Sculpted Solidity · 플래그십 PHEV 외관"
+        },
+        {
+          "src": "images/brands/mitsubishi/outlander_4.jpg",
+          "tag": "실내",
+          "label": "브릭 브라운 세미아닐린 가죽 · 다이아몬드 퀼팅 & 콘솔"
+        }
+      ],
+      "name": "아웃랜더 (2025/2026 F/L)",
+      "en": "BOLD STRIDE · FLAGSHIP PHEV",
+      "category": "suv",
+      "date": "2025.02 부분변경",
+      "badge": "베스트셀러 F/L",
+      "concept": "Bold Stride · Solid Touch · Omotenashi",
+      "news": "북미·일본 시장 2025년형 대대적 내장재 리프레시. 센터콘솔 재설계, 통풍시트 최초 적용, 야마하 12스피커 탑재.",
+      "swatches": [
+        {
+          "name": "브릭 브라운 세미아닐린 가죽",
+          "color": "#7A3E2E"
+        },
+        {
+          "name": "라이트 그레이 합성피혁+스웨이드",
+          "color": "#C8C9C7"
+        },
+        {
+          "name": "도어 앰비언트 & 퀼팅 트림",
+          "color": "#33363A"
+        }
+      ],
+      "cmfShort": "신규 브릭 브라운(Brick Brown) 세미아닐린 가죽 + 스웨이드 인서트 + 콘솔 개선",
+      "exterior": [
+        "Sculpted Solidity(덩어리를 깎아낸 듯한 날카로운 캐릭터 라인) + Hexaguard Horizon 리어"
+      ],
+      "interior": [
+        "고객 피드백을 반영해 센터콘솔 구조 전면 수정(컵홀더 위치·수납성·암레스트 개선)",
+        "야마하(YAMAHA) 프리미엄 오디오 스피커 그릴 디테일 조화"
+      ],
+      "surface": [
+        "<strong>브릭 브라운(Brick Brown) 다이아몬드 스티칭:</strong> 최상위 트림 시트·도어 패널에 깊은 적갈색 세미아닐린 가죽과 입체 퀼팅 적용",
+        "<strong>라이트 그레이 + 스웨이드 인서트:</strong> 미드트림 최초 밝은 톤 실내 도입, 내구성 있는 합성피혁에 스웨이드 질감 믹스매치",
+        "<strong>Solid Touch 단면 설계:</strong> 손에 쥐는 스티어링·노브류의 단면과 표면 촉감을 정밀 튜닝"
+      ],
+      "meetingPoint": "기존 어두운 인테리어에서 브릭 브라운·라이트 그레이+스웨이드 믹스로 컬러/질감 스펙트럼을 넓힌 리프레시 사례."
+    },
+    {
+      "id": "delica-mini-2025",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/delica_1.jpg",
+          "tag": "외관",
+          "label": "반원형 LED 라이트 · 아웃도어 경차 SUV 룩"
+        },
+        {
+          "src": "images/brands/mitsubishi/delica_4.jpg",
+          "tag": "CMF",
+          "label": "상위 트림 글램핑 코티지 베이지 톤온톤"
+        }
+      ],
+      "name": "신형 델리카 미니 (Delica Mini)",
+      "en": "SUPER HEIGHT-WAGON KEI",
+      "category": "kei",
+      "date": "2025.10 출시",
+      "badge": "일본 풀체인지",
+      "concept": "글램핑 코티지 가구 감성 × 아웃도어 툴(Tool)",
+      "news": "2025년 9월 18일 풀체인지 발표, 10월 29일 일본 출시. 디자인 총괄 알레산드로 담브로시오가 가장 애착을 보인 핵심 차종.",
+      "swatches": [
+        {
+          "name": "샌드 베이지 펄 (외장 신규)",
+          "color": "#C8B99B"
+        },
+        {
+          "name": "데님 블루 펄 (외장 신규)",
+          "color": "#4B6782"
+        },
+        {
+          "name": "글램핑 베이지 내장 톤",
+          "color": "#D8CEBE"
+        }
+      ],
+      "cmfShort": "글램핑 가구 느낌의 베이지 톤 통일(상위) / 블랙+유쾌한 컬러 포인트(기본)",
+      "exterior": [
+        "총 15가지 바디 컬러(투톤 6종 + 모노톤 9종) — 캠핑 장비와 어우러지는 샌드 베이지 펄, 데님 블루 펄 신규 추가"
+      ],
+      "interior": [
+        "12.3인치+7인치 모놀리식 디스플레이 · A필러 각도 조정으로 실내 길이 115mm 확대"
+      ],
+      "surface": [
+        "<strong>상위 트림 글램핑 톤온톤:</strong> 코티지 가구에서 착안한 따뜻한 베이지 베이스에 시트 소재·컬러 톤을 하나로 통일",
+        "<strong>스탠다드 트림 컬러 액센트:</strong> 블랙 가죽 베이스 위에 발랄한 포인트 컬러 스티치/가니시 배치",
+        "<strong>실용적 도구(Tool) 텍스처:</strong> 아웃도어 사용을 고려해 오염·스크래치에 강한 기능성 표면 마감"
+      ],
+      "meetingPoint": "경차(Kei)급에서도 단순 저가 블랙 사출이 아니라 ‘글램핑 가구’ 컨셉의 CMF 스토리텔링으로 고급화한 점이 인상적."
+    },
+    {
+      "id": "xforce-2025",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/xforce-2025-1.jpg",
+          "tag": "외관",
+          "label": "Silky & Solid · 화이트 HEV 측면 실루엣"
+        },
+        {
+          "src": "images/brands/mitsubishi/xforce-2025-2.jpg",
+          "tag": "CMF",
+          "label": "화이트 멜란지 패브릭 랩핑 IP & 도어 트림"
+        }
+      ],
+      "name": "엑스포스 (Xforce / HEV)",
+      "en": "COMPACT SUV · SILKY & SOLID",
+      "category": "suv",
+      "date": "2025 HEV 확장",
+      "badge": "iF 디자인상 수상",
+      "concept": "Silky & Solid · 거실 같은 멜란지 패브릭 캐빈",
+      "news": "2024 iF 디자인 어워드 수상작. 2025년 PHEV 유래 하이브리드(HEV) 모델을 태국 등 아세안 시장에 본격 확대.",
+      "swatches": [
+        {
+          "name": "멜란지 패브릭 랩핑 IP",
+          "color": "#8C8B87"
+        },
+        {
+          "name": "T-Shape 라이트 시그니처",
+          "color": "#D80C18"
+        }
+      ],
+      "cmfShort": "인스트루먼트 패널→도어 트림까지 연속 감싸는 ‘멜란지 패브릭’ 직물 장식",
+      "exterior": [
+        "상부 실키한 플로팅 루프 + 하부 근육질 펜더 플레어 조합, T자형 LED 시그니처"
+      ],
+      "interior": [
+        "12.3인치 SDA + 야마하 프리미엄 오디오(최상위 Ultimate X 트림)"
+      ],
+      "surface": [
+        "<strong>멜란지 패브릭(Mélange Fabric) IP 랩핑:</strong> 미쓰비시 최초로 IP 전면에서 도어 트림까지 직조감이 살아있는 멜란지 원단을 연속 적용해 거실 같은 아늑함 구현",
+        "<strong>연속 감싸기 구조(Wrap-around):</strong> 소재 이음부를 최소화해 시각적 개방감과 포근한 감쌈(Enclosure) 동시 달성"
+      ],
+      "meetingPoint": "가죽·플라스틱 일변도에서 벗어나 ‘패브릭 텍스처’를 IP·도어 주요 장식재로 끌어올린 대표 모델."
+    },
+    {
+      "id": "triton-2024",
+      "brandId": "mitsubishi",
+      "photos": [
+        {
+          "src": "images/brands/mitsubishi/triton-2024-1.jpg",
+          "tag": "외관",
+          "label": "야마부키 오렌지 메탈릭 · Beast Mode 전면"
+        },
+        {
+          "src": "images/brands/mitsubishi/triton-2024-2.jpg",
+          "tag": "실내",
+          "label": "Horizontal Axis · 쿨 메탈릭 공조 & 장갑용 다이얼"
+        }
+      ],
+      "name": "신형 트라이튼 (Triton / L200)",
+      "en": "1-TON PICKUP · BEAST MODE",
+      "category": "pickup",
+      "date": "2024~2025 전개",
+      "badge": "굿디자인·iF 수상",
+      "concept": "Beast Mode · 항공기 콕핏형 Horizontal Axis",
+      "news": "6세대 풀체인지로 12년 만에 일본 시장 복귀. iF 디자인 어워드·굿디자인 어워드 동시 석권.",
+      "swatches": [
+        {
+          "name": "야마부키 오렌지 메탈릭",
+          "color": "#E06D1B"
+        },
+        {
+          "name": "다크 티타늄 언더가드",
+          "color": "#45484C"
+        },
+        {
+          "name": "쿨 메탈릭 공조 베젤",
+          "color": "#9BA2AA"
+        }
+      ],
+      "cmfShort": "더운 지역용 쿨 메탈릭 조 트림 + 블랙·오렌지 고대비 + 장갑용 고촉감 다이얼",
+      "exterior": [
+        "<strong>야마부키 오렌지 메탈릭 & 블레이드 실버:</strong> 고휘도 메탈릭 도장 신규 개발, 최상위 트림은 다크 티타늄 언더가드·블랙 도금 파츠 조합"
+      ],
+      "interior": [
+        "항공기 콕핏 모티브의 두꺼운 입체 수평축(Horizontal Axis) + 승객 보호용 소프트 패드"
+      ],
+      "surface": [
+        "<strong>시각적 쿨링 메탈릭 파츠:</strong> 기온이 높은 아세안 시장을 겨냥해 공조기 주변에 시원한 느낌의 금속 질감(메탈릭 도장/증착) 다수 배치",
+        "<strong>고대비 스포티 CMF:</strong> 블랙 베이스 메탈릭 장식에 오렌지 액센트로 날카로움 부여",
+        "<strong>장갑 대응 촉각 설계(Mitsubishi Touch):</strong> 작업용 장갑을 끼고도 조작감이 확실한 널링·단차·스위치 반발력 설계"
+      ],
+      "meetingPoint": "타깃 시장 기후(시원한 메탈릭)와 사용 환경(장갑 착용 널링/촉감)을 CMF와 표면 가공에 직결시킨 실용주의 디자인."
+    }
+  ]
+}

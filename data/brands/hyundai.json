@@ -1,0 +1,196 @@
+{
+  "id": "hyundai",
+  "name": "현대",
+  "en": "HYUNDAI",
+  "dna": {
+    "tag": "2025–2026 디자인 · CMF",
+    "pillars": [
+      {
+        "k": "Natural Lounge",
+        "v": "아이오닉 9 · 옥수수 바이오 스웨이드 & 리얼 알루미늄"
+      },
+      {
+        "k": "Pleos Glass",
+        "v": "싼타페 FL · 17인치 대형 디스플레이 & 수직 H-램프"
+      },
+      {
+        "k": "Bio Paint",
+        "v": "옥수수·유채씨·폐타이어 기반 바이오·리사이클 도료"
+      }
+    ],
+    "summary": "현대차는 아이오닉 9의 ‘내추럴 라운지’와 옥수수 바이오 스웨이드·바이오 PU 도장 CMF를 비롯해, 2026년 싼타페 페이스리프트의 17인치 플레오스 글라스 콕핏과 절제된 아웃도어 무광 가니시로 진화하고 있습니다."
+  },
+  "models": [
+    {
+      "id": "hyundai-tucson-nx5-2026",
+      "brandId": "hyundai",
+      "photos": [
+        {
+          "src": "images/brands/hyundai/hyundai-tucson-nx5-2026-1.webp",
+          "tag": "일반형/매트",
+          "label": "2026 디 올 뉴 투싼 (NX5) · 드리프트우드 그레이 매트 & 아트 오브 스틸"
+        },
+        {
+          "src": "images/brands/hyundai/hyundai-tucson-nx5-2026-2.webp",
+          "tag": "외관",
+          "label": "2026 디 올 뉴 투싼 (NX5) XRT PRO · 레드 락 오렌지 & 아트 오브 스틸"
+        }
+      ],
+      "name": "현대 디 올 뉴 투싼 (NX5 · 5세대)",
+      "en": "ALL-NEW TUCSON (NX5) · 2026.10 공개",
+      "category": "suv",
+      "date": "2026.10 공개",
+      "badge": "2026 풀체인지",
+      "concept": "Art of Steel 조형 · 컬러 트래블(Color Travel) 도장 & 2단 가구형 크래시패드",
+      "news": "2026년 10월 공개된 5세대 완전변경 투싼(NX5). 레인저 그린·코디악 블루·드리프트우드 그레이 등 빛 각도에 따라 색이 변하는 컬러 트래블 도장과 Pleos Connect 17인치+9.9인치 슬림 디스플레이, 머드 그레이/도브 그레이 투톤 내장을 적용.",
+      "swatches": [
+        {
+          "name": "레인저 그린 펄/매트 (컬러트래블)",
+          "color": "#4B6353"
+        },
+        {
+          "name": "코디악 블루 펄 (바이올렛↔터콰이즈)",
+          "color": "#2E4E6E"
+        },
+        {
+          "name": "드리프트우드 그레이 / 머드·도브 투톤",
+          "color": "#7E7A74"
+        }
+      ],
+      "cmfShort": "각도에 따라 색이 변하는 컬러 트래블 외장 도장 + 머드/도브 그레이 투톤 + 2단 오픈 트레이 IP",
+      "exterior": [
+        "‘아트 오브 스틸(Art of Steel)’ 근육질 펜더와 H-엣지 간접 조명, 도어 열림각 83° 확대",
+        "레인저 그린·코디악 블루·드리프트우드 그레이·레드 락 오렌지(유광/무광)"
+      ],
+      "interior": [
+        "상단 소프트 쿠셔닝 + 하단 오픈 트레이 2단 레이어드 크래시패드",
+        "Pleos Connect 17인치/12.9인치 + 9.9인치 슬림 클러스터 & 더블 D컷 스티어링"
+      ],
+      "surface": [
+        "<strong>컬러 트래블 도장 & XRT 다크 메탈:</strong> 빛의 각도에 따라 그린→레드, 바이올렛→터콰이즈로 변하는 특수 안료 도장과 XRT 전용 다크 메탈 액센트"
+      ],
+      "meetingPoint": "현재 양산 대응 중인 NX5a 차세대 투싼의 컬러 트래블 외장 팔레트와 머드/도브 그레이·다크 메탈 내장 CMF 기준."
+    },
+    {
+      "id": "hyundai-ioniq9-2025",
+      "brandId": "hyundai",
+      "photos": [
+        {
+          "src": "images/brands/hyundai/hk_ioniq9_1.jpg",
+          "tag": "외관/실내",
+          "label": "아이오닉 9 · 내추럴 라운지 & 2열 스위블 시트"
+        }
+      ],
+      "name": "현대 아이오닉 9 (IONIQ 9)",
+      "en": "FLAGSHIP 3-ROW EV SUV · 2025",
+      "category": "suv",
+      "date": "2025 출시",
+      "badge": "레드닷 어워드",
+      "concept": "Natural Lounge · 옥수수 바이오 스웨이드(55% 바이오 PTT) & 리얼 알루미늄",
+      "news": "2025 레드닷 디자인 어워드 수상. 2열 스위블 시트와 슬라이딩 유니버설 아일랜드 2.0 콘솔, 자연에서 영감받은 외장 컬러 적용.",
+      "swatches": [
+        {
+          "name": "셀라돈 그레이 / 이오노스피어 그린",
+          "color": "#4E5D52"
+        },
+        {
+          "name": "코냑 브라운 · 도브 그레이",
+          "color": "#8B5A3C"
+        },
+        {
+          "name": "옥수수 유래 바이오 스웨이드",
+          "color": "#D6D3CD"
+        }
+      ],
+      "cmfShort": "크래시패드 리얼 알루미늄 + 천장/필러 옥수수 바이오 스웨이드 + 바이오 PU 도장",
+      "exterior": [
+        "청자(Celadon) 그레이, 선셋 브라운 펄 등 자연·전통에서 착안한 프리미엄 외장 팔레트"
+      ],
+      "interior": [
+        "타원형 디테일과 플로팅 대시보드, 1·2열 릴랙션/마사지 & 2열 회전 시트"
+      ],
+      "surface": [
+        "<strong>바이오 스웨이드 & 소프트 터치 페인트:</strong> 옥수수 추출 바이오 PTT 원사 55% 스웨이드와 바이오 기반 PU 크래시패드 마감"
+      ],
+      "meetingPoint": "국산 대형 EV의 럭셔리 친환경 소재 배합(리얼 알루미늄 + 바이오 스웨이드 + 바이오 도료) 기준점."
+    },
+    {
+      "id": "hyundai-santafe-fl-2026",
+      "brandId": "hyundai",
+      "photos": [
+        {
+          "src": "images/brands/hyundai/brief_santafe_1.jpg",
+          "tag": "외관",
+          "label": "2026 현대 싼타페 페이스리프트 · 수직 H-램프 & 와이드 테일"
+        }
+      ],
+      "name": "현대 싼타페 페이스리프트 (2026)",
+      "en": "MID-SIZE SUV FACELIFT · 2026",
+      "category": "suv",
+      "date": "2026 공개",
+      "badge": "2026 신차",
+      "concept": "수직 H-라이트 시그니처 · 플레오스 커넥트 17인치 센터 디스플레이",
+      "news": "H형 후면 램프를 수직형으로 재설계하고 17인치 와이드 인포테인먼트(Pleos Connect)와 투톤 캘리그래피 내장을 적용한 부분변경 모델.",
+      "swatches": [
+        {
+          "name": "어스 브래스 매트",
+          "color": "#8A7967"
+        },
+        {
+          "name": "피칸 브라운 나파 투톤",
+          "color": "#6E473B"
+        }
+      ],
+      "cmfShort": "수직형 라이트 시그니처 + 플레오스 17인치 글라스 + 아웃도어 무광 가니시",
+      "exterior": [
+        "리어 램프 위치 상향·수직화 및 다크 크롬/무광 클래딩 정리"
+      ],
+      "interior": [
+        "17인치 Pleos 디스플레이 중심의 간결한 수평 콕핏"
+      ],
+      "surface": [
+        "<strong>대화면 통합 & 무광/다크메탈 절제:</strong> 스위치류를 줄이고 글라스 면적을 키우며 외장 램프 그래픽을 정돈"
+      ],
+      "meetingPoint": "국산 주력 패밀리 SUV의 부분변경 시 램프·그릴·글라스 콕핏 수정 방향."
+    },
+    {
+      "id": "hyundai-custo-2027",
+      "brandId": "hyundai",
+      "photos": [
+        {
+          "src": "images/brands/hyundai/brief_custo_1.jpg",
+          "tag": "외관",
+          "label": "2027 현대 커스토(Custo) · 6~7인승 패밀리 MPV"
+        }
+      ],
+      "name": "현대 커스토 (Custo · 2027 신형)",
+      "en": "HYUNDAI CUSTO MPV · 브리핑 연동",
+      "category": "suv",
+      "date": "2026.12 브리핑",
+      "badge": "브리핑 연동",
+      "concept": "파라메트릭 쥬얼 그릴 · 크롬리스 다크 가니시 & 패밀리 라운지",
+      "news": "아침 브리핑(12/5)에서 다룬 현대차 6~7인승 패밀리 MPV. 전면 램프 일체형 그릴과 내구성 높은 가죽·무광 트림 적용.",
+      "swatches": [
+        {
+          "name": "폴라 화이트 / 다크 메탈",
+          "color": "#CBD5E1"
+        },
+        {
+          "name": "블랙 모노톤 인조가죽",
+          "color": "#1E293B"
+        }
+      ],
+      "cmfShort": "일체형 그릴 가니시 + 다인승 내구 인조가죽 & 2열 캡틴시트",
+      "exterior": [
+        "히든 라이팅 결합 프론트 그릴과 슬라이딩 도어 캐릭터 라인"
+      ],
+      "interior": [
+        "세로형 센터 디스플레이 및 2열 독립 캡틴 시트"
+      ],
+      "surface": [
+        "<strong>다인승 내구 CMF:</strong> 가족 단위 승하차가 잦은 MPV 특성에 맞춘 오염 방지 인조가죽·무광 스위치"
+      ],
+      "meetingPoint": "아침 브리핑 연계 — 현대 MPV 라인업의 내구 소재 및 패밀리룩."
+    }
+  ]
+}

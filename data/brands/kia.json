@@ -1,0 +1,236 @@
+{
+  "id": "kia",
+  "name": "기아",
+  "en": "KIA",
+  "dna": {
+    "tag": "2025–2026 디자인 · CMF",
+    "pillars": [
+      {
+        "k": "10 Material Solutions",
+        "v": "천연가죽 단계적 축소 및 바이오/재생 소재"
+      },
+      {
+        "k": "Opposites United",
+        "v": "따뜻한 재생 패브릭 × 차가운 메탈릭 대비"
+      },
+      {
+        "k": "Biofabrication",
+        "v": "버섯 균사체(Mycelium) & 니트 헤드라이닝"
+      }
+    ],
+    "summary": "기아는 EV9·EV3를 기점으로 천연가죽을 바이오 PU·재생 PET로 대체하는 10대 친환경 소재 솔루션을 전 차종에 확대하고 있으며, 2026년 셀토스 풀체인지와 EV4/EV5 GT에서는 무광 X-Line·네온 액센트·니트 헤드라이닝으로 세분화하고 있습니다."
+  },
+  "models": [
+    {
+      "id": "kia-seltos-2026",
+      "brandId": "kia",
+      "photos": [
+        {
+          "src": "images/brands/kia/hk_seltos_1.jpg",
+          "tag": "외관",
+          "label": "2026.01 출시 디 올 뉴 셀토스 (하이브리드 추가)"
+        }
+      ],
+      "name": "기아 디 올 뉴 셀토스 (2세대 풀체인지)",
+      "en": "ALL-NEW SELTOS HEV · 2026.01 출시",
+      "category": "suv",
+      "date": "2026.01 출시",
+      "badge": "2026 풀체인지",
+      "concept": "하이브리드 최초 탑재 · 마롱 브라운/헌터 그린 내장 & 바이브로 사운드 시트",
+      "news": "2026년 1월 계약 개시(6년 만의 완전변경, 1.6 HEV 19.5km/L·실내 V2L). 파노라믹 와이드 디스플레이, 핫스탬핑 그릴, X-Line 무광 컬러(마그마 레드/아이보리 실버) 적용.",
+      "swatches": [
+        {
+          "name": "아이스버그 그린 / 프로스트 블루",
+          "color": "#5A7D7C"
+        },
+        {
+          "name": "마그마 매트 레드 (X-Line)",
+          "color": "#991B1B"
+        },
+        {
+          "name": "스모키 블랙 / 헌터 그린 내장",
+          "color": "#27362B"
+        }
+      ],
+      "cmfShort": "핫스탬핑 라디에이터 그릴 + X-Line 무광 외장 + 바이브로 진동 시트",
+      "exterior": [
+        "다크메탈 포켓 가니시·블랙하이그로시 클래딩과 유광 6종/무광 2종(X-Line) 팔레트"
+      ],
+      "interior": [
+        "12.3+5+12.3인치 파노라믹 디스플레이 + 그레이/브라운/헌터 그린 3종 내장"
+      ],
+      "surface": [
+        "<strong>핫스탬핑 그릴 & 무광 X-Line:</strong> 소형 SUV급에서도 핫스탬핑 입체 패턴과 무광 도장, 헌터 그린 내장을 적극 도입"
+      ],
+      "meetingPoint": "2026년 1월 국내 출시된 최신 풀체인지 모델의 그릴·무광 트림·내장 컬러 구성."
+    },
+    {
+      "id": "kia-ev4-ev5-gt-2026",
+      "brandId": "kia",
+      "photos": [
+        {
+          "src": "images/brands/kia/hk_ev4_gt_1.jpg",
+          "tag": "외관",
+          "label": "2026.02 출시 기아 EV4 GT · EV5 GT"
+        }
+      ],
+      "name": "기아 EV4 GT · EV5 GT (2026 연식)",
+      "en": "HIGH-PERFORMANCE EV GT · 2026.02 출시",
+      "category": "suv",
+      "date": "2026.02 출시",
+      "badge": "2026 신차",
+      "concept": "네온 캘리퍼 & 스웨이드 스포츠 시트 · 전동화 고성능 GT 패밀리",
+      "news": "2026년 2월 2일 EV3 GT·EV4 GT·EV5 GT 동시 출시. 듀얼 모터 292~306PS, 가상 변속, 네온 브레이크 캘리퍼와 그레이 니트 헤드라이닝(EV4 어스) 등 적용.",
+      "swatches": [
+        {
+          "name": "GT 네온 액센트 포인트",
+          "color": "#A3E635"
+        },
+        {
+          "name": "스웨이드 스포츠 시트",
+          "color": "#1F2937"
+        },
+        {
+          "name": "그레이 니트 헤드라이닝",
+          "color": "#9CA3AF"
+        }
+      ],
+      "cmfShort": "스웨이드 + 네온 스티치 스포츠 시트 + 다크 그레이 글로스 트림(2026 EV9)",
+      "exterior": [
+        "GT 전용 20인치 휠, 네온 브레이크 캘리퍼, 전용 프론트/리어 범퍼 가니시"
+      ],
+      "interior": [
+        "1열 스웨이드+네온 스포츠 시트, 전용 3스포크 휠, 2열 차음 글라스"
+      ],
+      "surface": [
+        "<strong>니트 헤드라이닝 & 스웨이드:</strong> 기존 부직포 대신 니트 직물 헤드라이닝과 스웨이드 감싸기로 촉감 고급화"
+      ],
+      "meetingPoint": "2026년형 기아 EV 전 라인업의 네온 포인트·니트 헤드라이닝·스웨이드 적용 사례."
+    },
+    {
+      "id": "kia-ev3-2025",
+      "brandId": "kia",
+      "photos": [
+        {
+          "src": "images/brands/kia/hk_ev3_1.jpg",
+          "tag": "CMF",
+          "label": "기아 EV3 · 재활용 패브릭 크래시패드 & 슬라이딩 테이블"
+        }
+      ],
+      "name": "기아 EV3 (Extension of Living Space)",
+      "en": "COMPACT EV SUV · RED DOT BEST OF BEST",
+      "category": "suv",
+      "date": "2025 수상",
+      "badge": "레드닷 최우수상",
+      "concept": "생활 공간의 확장 · 재활용 패브릭 대시보드 & 숨겨진 포인트 컬러",
+      "news": "2025 레드닷 어워드 자동차 부문 최우수상(Best of the Best). 폐차 플라스틱 재활용 외장 가니시와 내장 재생 패브릭·바이오 PU 결합.",
+      "swatches": [
+        {
+          "name": "어벤츄린 그린 / 프로스트 블루",
+          "color": "#5E786E"
+        },
+        {
+          "name": "재생 패브릭(대시·도어)",
+          "color": "#9CA3AF"
+        },
+        {
+          "name": "수납공간 오렌지/라이트블루 포인트",
+          "color": "#EA580C"
+        }
+      ],
+      "cmfShort": "보이는 곳엔 따뜻한 재생 패브릭, 슬라이딩 콘솔 하단 숨은 수납공간엔 오렌지/블루 반전 포인트",
+      "exterior": [
+        "범퍼·펜더·도어 하단 클래딩에 폐차에서 회수한 재활용 플라스틱(입자감 활용 가능) 적용"
+      ],
+      "interior": [
+        "슬라이딩 콘솔 테이블 + 시트백 최소 스티치 패브릭 보드 + 메쉬 헤드레스트"
+      ],
+      "surface": [
+        "<strong>가구·가전 감성 패브릭 × 쿨 메탈릭:</strong> ‘상반된 개념의 창의적 융합’에 맞춰 따뜻한 직물 대시보드와 차가운 세로형 메탈 도어 가니시 대비"
+      ],
+      "meetingPoint": "패브릭의 따뜻한 질감과 메탈릭 도어 가니시, 그리고 ‘열어봐야 보이는 숨은 포인트 컬러’ 연출 기법이 탁월."
+    },
+    {
+      "id": "kia-ev9-2025",
+      "brandId": "kia",
+      "photos": [
+        {
+          "src": "images/brands/kia/hk_ev9_1.jpg",
+          "tag": "외관/CMF",
+          "label": "기아 EV9 · 10가지 지속가능 소재 솔루션"
+        }
+      ],
+      "name": "기아 EV9 & 지속가능 CMF 로드맵",
+      "en": "KIA 10 MATERIAL SOLUTIONS · MYCELIUM",
+      "category": "suv",
+      "date": "2025–2026",
+      "badge": "소재 혁신",
+      "concept": "천연가죽 단계적 축소 · 10대 친환경 소재 & 차세대 버섯 균사체(Mycelium)",
+      "news": "EV9을 시작으로 천연가죽을 바이오 PU(옥수수·유칼립투스)로 대체 중이며, 사탕수수 바이오플라스틱·BTX 프리 도료·B-Comp 경량 섬유·균사체 가죽 개발 가속.",
+      "swatches": [
+        {
+          "name": "바이오 PU(옥수수·유칼립투스)",
+          "color": "#D4CFC7"
+        },
+        {
+          "name": "BTX-Free 친환경 도료",
+          "color": "#475569"
+        },
+        {
+          "name": "버섯 균사체(Mycelium) 차세대",
+          "color": "#8C6D53"
+        }
+      ],
+      "cmfShort": "대시보드(사탕수수 바이오플라스틱) · 시트(바이오 PU) · 헤드라이너(재생 PET) · 무도장 입자 수지",
+      "exterior": [
+        "BTX(벤젠·톨루엔·자일렌) 프리 페인트 및 폐어망·폐플라스틱 순환 외장 부품"
+      ],
+      "interior": [
+        "히든 터치 바(시동 시 점등되는 촉각 버튼) & 듀얼 컬러 앰비언트 무드 라이팅"
+      ],
+      "surface": [
+        "<strong>바이오 패브리케이션(Biofabrication):</strong> EV3/EV4 콘셉트에서 선보인 버섯 균사체 배양 파츠와 B-Comp 경량 섬유를 양산 내구 기준에 맞춰 고도화 중"
+      ],
+      "meetingPoint": "국내 완성차(현대·기아)가 협력사에 요구하는 10대 친환경 소재 스펙과 탈가죽·무도장 기준을 한눈에 파악할 수 있는 핵심 항목."
+    },
+    {
+      "id": "kia-pv5-2026",
+      "brandId": "kia",
+      "photos": [
+        {
+          "src": "images/brands/kia/brief_pv5_1.jpg",
+          "tag": "외관/소재",
+          "label": "기아 PV5 · 모듈형 PBV & 코오롱 Bio/TPU 소재"
+        }
+      ],
+      "name": "기아 PV5 (모듈형 PBV · 바이오/TPU)",
+      "en": "KIA PBV PV5 · 브리핑 연동",
+      "category": "suv",
+      "date": "2026.12 브리핑",
+      "badge": "브리핑 연동",
+      "concept": "이지 스왑 모듈러 바디 · 무도장 다크 클래딩 & 바이오/TPU 내구 소재",
+      "news": "아침 브리핑(12/6)에서 다룬 기아 목적기반차량(PBV) 첫 양산 모델. 코오롱인더스트리 등과 협업한 친환경 바이오·리사이클·고내구 TPU 외장/실내 소재 적용.",
+      "swatches": [
+        {
+          "name": "모듈러 클리어 화이트",
+          "color": "#E2E8F0"
+        },
+        {
+          "name": "무도장 내구 범퍼(TPU)",
+          "color": "#334155"
+        }
+      ],
+      "cmfShort": "교체형 무도장 범퍼 코너 + 고내구 바이오·TPU 플로어 & 시트",
+      "exterior": [
+        "스크래치 시 부분 교체가 쉬운 무도장 분할 범퍼 및 클래딩"
+      ],
+      "interior": [
+        "레일형 모듈 수납(AddGear)과 물청소 가능한 내구 바닥/도어 트림"
+      ],
+      "surface": [
+        "<strong>PBV 전용 고내구 CMF:</strong> 상용·패밀리 겸용 환경에 맞춘 무도장 텍스처 수지와 친환경 TPU 소재"
+      ],
+      "meetingPoint": "아침 브리핑 연계 — 기아 PBV와 국내 소재 협력사(코오롱 등)의 바이오/TPU 적용 사례."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "global-others",
+  "name": "렉서스·유럽",
+  "en": "LEXUS · LOTUS · PEUGEOT",
+  "dna": {
+    "tag": "아침 브리핑 연계 · 글로벌 CMF",
+    "pillars": [
+      {
+        "k": "Bamboo Layering",
+        "v": "렉서스 ES · 대나무 리얼 우드 적층 트림"
+      },
+      {
+        "k": "Wool & Carbon",
+        "v": "로터스 엘레트라 · 재생 카본 & 울 혼방"
+      },
+      {
+        "k": "3D Textile",
+        "v": "푸조 E-208 · 카본 패턴 소프트 대시 & 라임 스티치"
+      }
+    ],
+    "summary": "아침 브리핑에서 다룬 렉서스(대나무 우드), 로터스(모던 럭셔리 전기 하이퍼 SUV), 푸조(i-Cockpit 패브릭) 모델을 브랜드 탭에서도 바로 확인할 수 있습니다."
+  },
+  "models": [
+    {
+      "id": "lexus-es-2026",
+      "brandId": "global-others",
+      "photos": [
+        {
+          "src": "images/brands/global-others/brief_lexus_1.jpg",
+          "tag": "실내/외관",
+          "label": "2026 렉서스 ES · 대나무 레이어링 트림"
+        }
+      ],
+      "name": "렉서스 ES (2026 풀체인지)",
+      "en": "LEXUS ES · BAMBOO LAYERING",
+      "category": "suv",
+      "date": "2026.12 브리핑",
+      "badge": "브리핑 연동",
+      "concept": "대나무(Bamboo) 레이어링 트림 & 스핀들 바디 확장",
+      "news": "대나무 소재를 활용한 신개념 레이어링 인테리어 트림과 감성 조명 결합.",
+      "swatches": [
+        {
+          "name": "내추럴 뱀부 우드",
+          "color": "#C2A886"
+        },
+        {
+          "name": "소닉 이리듐",
+          "color": "#9CA3AF"
+        }
+      ],
+      "cmfShort": "대나무 레이어링 도어 트림 + 반투명 백라이트 연출",
+      "exterior": [
+        "차체 일체형 스핀들 바디 그릴과 슬림 L-램프"
+      ],
+      "interior": [
+        "전통 공예에서 착안한 대나무 적층 도어 가니시"
+      ],
+      "surface": [
+        "<strong>친환경 내추럴 우드 2.0:</strong> 기존 호두나무 대신 빠른 생장 주기의 대나무 소재와 백라이팅 결합"
+      ],
+      "meetingPoint": "토요타/렉서스의 프리미엄 친환경 우드 트림 신공법."
+    },
+    {
+      "id": "lotus-eletre-2026",
+      "brandId": "global-others",
+      "photos": [
+        {
+          "src": "images/brands/global-others/brief_lotus_1.jpg",
+          "tag": "외관",
+          "label": "로터스 엘레트라 · 하이퍼 EV SUV"
+        }
+      ],
+      "name": "로터스 엘레트라 (Eletre)",
+      "en": "LOTUS HYPER-SUV · 2026",
+      "category": "suv",
+      "date": "2026.12 브리핑",
+      "badge": "브리핑 연동",
+      "concept": "리사이클 카본 · 리퀴드 메탈 & 알칸타라 하이퍼 콕핏",
+      "news": "재생 카본 파이버와 울 혼방 직물, 아노다이징 브론즈 메탈 액센트를 조합한 럭셔리 전기 SUV.",
+      "swatches": [
+        {
+          "name": "갤로웨이 그린",
+          "color": "#2C4C3E"
+        },
+        {
+          "name": "브론즈 아노다이징 메탈",
+          "color": "#9A7B56"
+        }
+      ],
+      "cmfShort": "재생 포지드 카본 + 울 혼방 직물 + 샴페인 골드/브론즈 메탈릭",
+      "exterior": [
+        "공력 다공성(Porosity) 에어로 덕트와 카본 립"
+      ],
+      "interior": [
+        "울 혼방 패브릭과 초슬림 리트랙터블 OLED 디스플레이"
+      ],
+      "surface": [
+        "<strong>스포티 울 & 리사이클 카본:</strong> 가죽을 줄이고 고성능 울 직물과 재생 카본으로 경량·고급화"
+      ],
+      "meetingPoint": "하이퍼카 브랜드의 탈가죽·울 직물·재생 카본 활용."
+    },
+    {
+      "id": "peugeot-e208-2026",
+      "brandId": "global-others",
+      "photos": [
+        {
+          "src": "images/brands/global-others/brief_peugeot_1.jpg",
+          "tag": "외관",
+          "label": "푸조 E-208 · 아이코닉 3-클로 라이트"
+        }
+      ],
+      "name": "푸조 E-208 (GT / 풀체인지)",
+      "en": "PEUGEOT E-208 · STELLANTIS",
+      "category": "suv",
+      "date": "2026.12 브리핑",
+      "badge": "브리핑 연동",
+      "concept": "i-Cockpit 3D 클러스터 · 카본 룩 대시보드 & 알칸타라 투톤",
+      "news": "소형 해치백에서도 3-클로 LED 시그니처와 입체 직물·라임 스티치 포인트 구현.",
+      "swatches": [
+        {
+          "name": "아게다 옐로우",
+          "color": "#D4D842"
+        },
+        {
+          "name": "알칸타라 × 라임 스티치",
+          "color": "#374151"
+        }
+      ],
+      "cmfShort": "카본 패턴 소프트 대시 + 알칸타라 & 라임 그린 스티치",
+      "exterior": [
+        "무도장 블랙 휠 아치 클래딩과 3줄 사자 발톱 DRL"
+      ],
+      "interior": [
+        "콤팩트 D컷 휠과 입체 3D 클러스터, 패브릭/알칸타라 시트"
+      ],
+      "surface": [
+        "<strong>소형차 감성 스티치:</strong> 콤팩트 차급에서도 라임 스티치와 입체 직물로 스포티함 강조"
+      ],
+      "meetingPoint": "유럽 B세그먼트의 비가죽 패브릭·포인트 스티치 활용."
+    }
+  ]
+}

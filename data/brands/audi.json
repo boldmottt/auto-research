@@ -1,0 +1,74 @@
+{
+  "id": "audi",
+  "name": "아우디",
+  "en": "AUDI",
+  "dna": {
+    "tag": "2025–2026 PPE · CMF",
+    "pillars": [
+      {
+        "k": "Softwrap",
+        "v": "도어에서 콕핏을 감싸는 패브릭/스웨이드 띠"
+      },
+      {
+        "k": "Material from Inside",
+        "v": "재활용 100% Cascade 패브릭 & Dinamica"
+      },
+      {
+        "k": "Digital Stage",
+        "v": "OLED 커브드 파노라믹 디스플레이 & 인터랙션 라이트"
+      }
+    ],
+    "summary": "아우디는 PPE 플랫폼(Q6 e-tron · A6 e-tron)에서 ‘인사이드 아웃(Inside-Out)’ 철학을 내세워 100% 재활용 폴리에스터 Cascade 직물, 다이나미카(Dinamica) 스웨이드, 오픈포어 우드를 도어와 대시보드를 잇는 소프트랩(Softwrap) 구조로 감싸고 있습니다."
+  },
+  "models": [
+    {
+      "id": "audi-q6-etron-2026",
+      "brandId": "audi",
+      "photos": [
+        {
+          "src": "images/brands/audi/audi-q6-etron-2026-1.webp",
+          "tag": "외관",
+          "label": "아우디 Q6 스포트백 e-tron · 마그넷 그레이"
+        },
+        {
+          "src": "images/brands/audi/audi-q6-etron-2026-2.webp",
+          "tag": "실내",
+          "label": "소프트랩(Softwrap) 콕핏 & 다이내믹 인터랙션 라이트"
+        }
+      ],
+      "name": "아우디 Q6 e-tron / 스포트백",
+      "en": "PPE PLATFORM SUV · 2025–2026",
+      "category": "suv",
+      "date": "2025–2026",
+      "badge": "소프트랩 CMF",
+      "concept": "Softwrap(소프트랩) 3D 텍스타일 · Cascade/Dinamica 재생 직물 & 매트 브러시드 알루미늄",
+      "news": "아우디 차세대 PPE 첫 모델. 도어 트림에서 콕핏 전체를 하나의 띠로 감싸는 소프트랩에 재활용 폴리에스터 ‘캐스케이드(Cascade)’ 직물과 다이나미카 스웨이드를 적용하고, 앞유리 하단 인터랙션 라이트를 결합.",
+      "swatches": [
+        {
+          "name": "마그넷 그레이 (솔리드풍)",
+          "color": "#4B5259"
+        },
+        {
+          "name": "캐스케이드 100% 재생 직물",
+          "color": "#374151"
+        },
+        {
+          "name": "오픈포어 버치 / 다크 알루미늄",
+          "color": "#64748B"
+        }
+      ],
+      "cmfShort": "도어~IP 일체형 소프트랩(Softwrap) + 100% 재생 Cascade 직물 + 앤트러사이트 알루미늄",
+      "exterior": [
+        "액티브 디지털 라이트 시그니처(매트릭스 LED & 2세대 디지털 OLED 리어 램프)"
+      ],
+      "interior": [
+        "11.9 + 14.5인치 OLED 커브드 디스플레이 + 10.9인치 동승석 프라이버시 스크린",
+        "상단 대시보드·도어를 하나로 잇는 패브릭 소프트랩과 다이내믹 인터랙션 라이트(84개 LED)"
+      ],
+      "surface": [
+        "<strong>자연 섬유감 재활용 패브릭:</strong> 천연 울의 느낌을 살린 100% 재활용 폴리에스터 Cascade 직물과 고내구 Dinamica 마이크로화이버"
+      ],
+      "meetingPoint": "크래시패드와 도어트림이 하나의 직물 밴드로 이어지는 Softwrap 구조와 무광 직물 질감 구현 사례."
+    }
+  ]
+}

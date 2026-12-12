@@ -1,0 +1,114 @@
+{
+  "id": "mercedes",
+  "name": "벤츠",
+  "en": "MERCEDES-BENZ",
+  "dna": {
+    "tag": "2025–2026 EQ · CMF",
+    "pillars": [
+      {
+        "k": "Natural Fiber",
+        "v": "자동차 업계 최초 천연섬유(Natural Fiber) 트림"
+      },
+      {
+        "k": "142 Star Grille",
+        "v": "142개 크롬·조명 별 패턴 블랙 패널 그릴"
+      },
+      {
+        "k": "Floating Layers",
+        "v": "MBUX 슈퍼스크린 & 2단 플로팅 센터콘솔"
+      }
+    ],
+    "summary": "메르세데스-벤츠는 신형 CLA EQ와 GLC EQ에서 142개 조명 스타 패턴 그릴과 전면 유리급 MBUX 슈퍼스크린을 내세우는 한편, 오픈포어 우드·아노다이징 메탈릭과 함께 업계 최초 천연섬유(Natural Fiber) 트림 및 진주광택(Pearl Effect) 시트를 도입했습니다."
+  },
+  "models": [
+    {
+      "id": "benz-cla-eq-2026",
+      "brandId": "mercedes",
+      "photos": [
+        {
+          "src": "images/brands/mercedes/benz-cla-eq-2026-1.webp",
+          "tag": "외관",
+          "label": "2026 뉴 CLA EQ · 파타고니아 레드 & 142 스타 그릴"
+        },
+        {
+          "src": "images/brands/mercedes/benz-cla-eq-2026-2.webp",
+          "tag": "실내",
+          "label": "MBUX 슈퍼스크린 & 타르투포 브라운 투톤 콕핏"
+        }
+      ],
+      "name": "메르세데스-벤츠 뉴 CLA EQ",
+      "en": "ALL-NEW ELECTRIC CLA · 2025.03 공개 / 2026 출시",
+      "category": "suv",
+      "date": "2026 출시",
+      "badge": "2026 신차",
+      "concept": "142 스타 일루미네이티드 그릴 · 천연섬유(Natural Fiber) 트림 & 펄 이펙트 시트",
+      "news": "2025년 말~2026년 1분기 글로벌 출시. 800V 아키텍처와 142개 개별 조명 별 패턴 그릴, 리퀴드 크리스탈 그린/스카이 블루 외장색, 천연섬유·오픈포어 우드 트림 적용.",
+      "swatches": [
+        {
+          "name": "리퀴드 크리스탈 그린",
+          "color": "#4A7269"
+        },
+        {
+          "name": "스카이 블루 메탈릭",
+          "color": "#6B9AC4"
+        },
+        {
+          "name": "블랙 / 클린 화이트 펄",
+          "color": "#E5E7EB"
+        }
+      ],
+      "cmfShort": "142개 조명 스타 그릴 + 천연섬유(Natural Fiber)·오픈포어 우드 + 블랙/화이트 펄 투톤",
+      "exterior": [
+        "142개 크롬·조명 별이 박힌 그릴 패널과 별 형상 헤드램프 DRL",
+        "프레임리스 도어와 파노라믹 글라스 루프(적외선·LowE 코팅)"
+      ],
+      "interior": [
+        "10.25 + 14 + 14인치 일체형 글라스 MBUX 슈퍼스크린 & 2단 플로팅 센터콘솔",
+        "관형(Tubular) 풀핸들과 입체 가죽 도어 센터 패널"
+      ],
+      "surface": [
+        "<strong>천연섬유(Natural Fiber) & 펄 시트:</strong> 엔트리 세단에서도 오픈포어 우드·알루미늄 외에 독자적 천연섬유 트림과 진주광택 투톤 가죽으로 고급감 확보"
+      ],
+      "meetingPoint": "글래스 일체형 콕핏과 천연섬유 데코 트림, 진주광택(Pearl Effect) 시트 표면 처리 참고."
+    },
+    {
+      "id": "benz-glc-eq-2026",
+      "brandId": "mercedes",
+      "photos": [
+        {
+          "src": "images/brands/mercedes/benz-glc-eq-2026-1.webp",
+          "tag": "비교",
+          "label": "2026 벤츠 GLC EQ(좌) vs BMW iX3(우)"
+        }
+      ],
+      "name": "메르세데스-벤츠 GLC EQ",
+      "en": "GLC WITH EQ TECHNOLOGY · 2026 출시",
+      "category": "suv",
+      "date": "2026 출시",
+      "badge": "2026 신차",
+      "concept": "39.1인치 풀와이드 하이퍼/슈퍼스크린 & 물리 버튼 회귀 스티어링",
+      "news": "2026년형 핵심 전기 SUV. 800V 플랫폼, 570L 대용량 트렁크, 39.1인치 대형 디스플레이와 함께 운전자 조작 편의성을 위해 스티어링 휠에 물리 버튼과 로터리 롤러를 다시 적용.",
+      "swatches": [
+        {
+          "name": "하이테크 실버 / 블랙 글로스",
+          "color": "#94A3B8"
+        },
+        {
+          "name": "딥 블랙 아티코 · 스티치",
+          "color": "#1E293B"
+        }
+      ],
+      "cmfShort": "39.1인치 대시보드 글라스 + 스티어링 물리 롤러 복귀 + AR 앰비언트",
+      "exterior": [
+        "공력 최적화된 매끈한 EQ SUV 프로포션과 128L 프렁크"
+      ],
+      "interior": [
+        "상위 트림 39.1인치 풀와이드 스크린 및 물리 버튼이 살아난 신형 스티어링"
+      ],
+      "surface": [
+        "<strong>스크린 일체감 vs 촉각 복원:</strong> 대시보드를 덮는 거대한 유리 디스플레이 속에서도 손이 닿는 스티어링 휠에는 물리 롤러를 복원"
+      ],
+      "meetingPoint": "유럽 시장에서 BMW iX3와 정면 대결하는 중형 E-SUV의 디스플레이-물리버튼 균형점."
+    }
+  ]
+}

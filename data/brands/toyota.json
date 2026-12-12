@@ -1,0 +1,241 @@
+{
+  "id": "toyota",
+  "name": "도요타",
+  "en": "TOYOTA",
+  "dna": {
+    "tag": "2025–2026 디자인 · CMF",
+    "pillars": [
+      {
+        "k": "Mature Active",
+        "v": "크라운 에스테이트 · 빈티지 구름(雲) 패턴"
+      },
+      {
+        "k": "Animal-Free",
+        "v": "bZ4X · 얕고 미세한 시보의 부드러운 합피"
+      },
+      {
+        "k": "SUMITEX",
+        "v": "랜드크루저 250 · 자사 회수 PET 재활용 직물"
+      }
+    ],
+    "summary": "도요타는 2025~2026년 모델에서 ‘애니멀 프리’의 일환으로 거친 가죽 시보 대신 얕고 미세한 시보로 촉감을 높이고(bZ4X), 자사 공장 회수 PET로 만든 고내구 직물 SUMITEX(란쿠르 250)와 크라운 에스테이트의 빈티지 구름 패턴 등 독자적 소재 문법을 확장하고 있습니다."
+  },
+  "models": [
+    {
+      "id": "toyota-crown-estate-2025",
+      "brandId": "toyota",
+      "photos": [
+        {
+          "src": "images/brands/toyota/toyota_crown_1.jpg",
+          "tag": "외관",
+          "label": "크라운 에스테이트 · 바디컬러 일체형 메쉬 그릴"
+        }
+      ],
+      "name": "크라운 에스테이트 (Crown Estate)",
+      "en": "MATURE ACTIVE WAGON-SUV · 2025.03",
+      "category": "suv",
+      "date": "2025.03 출시",
+      "badge": "크라운 시리즈",
+      "concept": "Mature Active Cabin · 빈티지 ‘구름(雲)’ 패턴 트림 & 2m 풀플랫 데크",
+      "news": "16대 크라운 4종 라인업의 완결편(HEV/PHEV). 바디 동색 그라데이션 범퍼 그릴과 PHEV 전용 그레이시 블루 내장·왕관 로고 데크 체어/테이블 제공.",
+      "swatches": [
+        {
+          "name": "그레이시 블루 (구름 패턴)",
+          "color": "#5A6D7E"
+        },
+        {
+          "name": "새들 탄 (구름 패턴)",
+          "color": "#8F6242"
+        },
+        {
+          "name": "프레셔스 메탈 × 매시브 그레이",
+          "color": "#7D8287"
+        }
+      ],
+      "cmfShort": "위에서 아래로 메쉬 패턴이 변하는 바디 동색 그릴 + 새들 탄·그레이시 블루 빈티지 구름 패턴",
+      "exterior": [
+        "범퍼 일체형 바디 컬러 프론트 그릴(상하단 메쉬 밀도 가변)과 21인치 투톤 휠"
+      ],
+      "interior": [
+        "아일랜드 아키텍처 + 트림·시트에 빈티지풍 ‘구름(雲柄)’ 그래픽 적용",
+        "후석 폴딩 시 2m 완전 평탄화 러기지 + 고급 촉감 플로어 패브릭"
+      ],
+      "surface": [
+        "<strong>메쉬 밀도 그라데이션 & 구름 패턴:</strong> 외장은 도장 일체형 그릴 패턴 변화로, 내장은 가죽 위 빈티지 패턴으로 차별화"
+      ],
+      "meetingPoint": "바디 동색 그릴의 밀도 변화 그래픽과 레저(차박) 러기지 플로어 직물 고급화가 핵심 포인트."
+    },
+    {
+      "id": "toyota-bz4x-2026",
+      "brandId": "toyota",
+      "photos": [
+        {
+          "src": "images/brands/toyota/toyota_bz4x_1.jpg",
+          "tag": "외관",
+          "label": "2026 bZ4X 투어링 · 브릴리언트 브론즈 메탈릭"
+        }
+      ],
+      "name": "신형 bZ4X & bZ4X 투어링",
+      "en": "IMPROVED BEV SUV · 2025.11~2026.01",
+      "category": "suv",
+      "date": "2026.01 인도",
+      "badge": "부분변경 EV",
+      "concept": "애니멀 프리(Animal-Free) · 동물성 거친 시보를 버린 미세·천(浅) 시보 합성피혁",
+      "news": "14인치 멀티미디어·디지털 아일랜드 콘솔·64색 앰비언트로 대폭 개선. 컬러 디자이너 이에다 나오코가 주도한 신규 시트·소재 적용.",
+      "swatches": [
+        {
+          "name": "투어링 카키 (Earth Khaki)",
+          "color": "#6E735E"
+        },
+        {
+          "name": "웜 그레이 가니시 × 블랙",
+          "color": "#4B4E53"
+        },
+        {
+          "name": "재생 PET 우븐 패브릭",
+          "color": "#8C9196"
+        }
+      ],
+      "cmfShort": "가죽 모방의 거친 주름(시보)을 없애고 아주 얕고 매끄러운 미세 시보로 부드러운 촉감 구현",
+      "exterior": [
+        "해머헤드 전면 라이트바와 입체적 3D 범퍼 조형으로 존재감 강화"
+      ],
+      "interior": [
+        "슬림 수평 대시보드 + 10cm 낮춘 ‘디지털 아일랜드’ 콘솔 + 재생 PET 얀 직물"
+      ],
+      "surface": [
+        "<strong>탈(脫)천연가죽 시보 철학:</strong> 인조가죽이 굳이 동물 가죽의 울퉁불퉁한 시보를 흉내 내지 않고, 얕고 고운 시보로 오히려 더 매끄러운 착좌감과 유연성 확보"
+      ],
+      "meetingPoint": "「합피는 꼭 천연가죽 주름을 베껴야 할까?」에 대한 도요타 CMF팀의 명쾌한 해답(미세 시보)."
+    },
+    {
+      "id": "toyota-lc250-2025",
+      "brandId": "toyota",
+      "photos": [
+        {
+          "src": "images/brands/toyota/toyota_lc250_1.jpg",
+          "tag": "외관/실내",
+          "label": "랜드크루저 250 · 다크 체스트넛 & 티타늄 필름"
+        }
+      ],
+      "name": "랜드크루저 250 (Land Cruiser 250)",
+      "en": "HERITAGE OFF-ROADER · SUMITEX",
+      "category": "suv",
+      "date": "2025 판매",
+      "badge": "오프로드 헤리티지",
+      "concept": "자사 회수 PET 고내구 직물 ‘SUMITEX’ + 자일조(ザイル調) 티타늄 필름",
+      "news": "기능 우선 토글 스위치와 로프 스타일 파이핑·가공 메탈 질감으로 정통 오프로더 실용성 강조.",
+      "swatches": [
+        {
+          "name": "다크 체스트넛 가죽",
+          "color": "#5C3A28"
+        },
+        {
+          "name": "자일조 티타늄 필름 가니시",
+          "color": "#787B80"
+        },
+        {
+          "name": "SUMITEX 재활용 PET 직물",
+          "color": "#33363A"
+        }
+      ],
+      "cmfShort": "도요타 국내 사업장 회수 페트병 원사 SUMITEX + 등반 로프(Zail) 질감 티타늄 필름",
+      "exterior": [
+        "수평 기조 벨트라인과 높은 시인성, 오프로드 킥백 방지 스티어링 휠"
+      ],
+      "interior": [
+        "에어벤트·모드 셀렉터 주변 톱니(Serrated) 패턴과 로프형 시트 파이핑 디테일"
+      ],
+      "surface": [
+        "<strong>자일조(등반 로프) 티타늄 필름:</strong> 아웃도어 장비를 연상시키는 직조감 패턴 필름을 대시보드 가니시에 적용"
+      ],
+      "meetingPoint": "사내 폐플라스틱 순환(SUMITEX)과 아웃도어 모티브 인몰드 필름(자일조 티타늄) 적용 사례."
+    },
+    {
+      "id": "toyota-rav4-2026",
+      "brandId": "toyota",
+      "photos": [
+        {
+          "src": "images/brands/toyota/toyota-rav4-2026-1.jpg",
+          "tag": "외관",
+          "label": "6세대 신형 RAV4 · Z / Adventure / GR SPORT"
+        }
+      ],
+      "name": "신형 RAV4 6세대 (HEV · PHEV)",
+      "en": "6TH GEN RAV4 · 2026.03 PHEV / 11월 개량",
+      "category": "suv",
+      "date": "2026.03 / 11월",
+      "badge": "2026 풀체인지",
+      "concept": "3가지 개성(Z · Adventure · GR SPORT) & 도요타 최초 Arene OS",
+      "news": "2025.12 HEV에 이어 2026.03 PHEV(329ps, EV 150km), 2026.11 일부개량 출시. 어반 록·에베레스트 컬러와 아일랜드 아키텍처 실내, 12.9인치 디스플레이 적용.",
+      "swatches": [
+        {
+          "name": "어반 록 / 에베레스트 그린",
+          "color": "#5A6B5C"
+        },
+        {
+          "name": "아방가르드 브론즈 메탈릭",
+          "color": "#8A7356"
+        },
+        {
+          "name": "미네랄(Mineral) 내장",
+          "color": "#9CA3AF"
+        }
+      ],
+      "cmfShort": "트림별 3가지 프론트 페이스 차별화 + Adventure 전용 미네랄(Mineral) 실내 컬러",
+      "exterior": [
+        "Z(도심형 일체화 그릴)·Adventure(터프 클래딩)·GR SPORT(대형 매트 블랙 그릴) 3종 분화"
+      ],
+      "interior": [
+        "수평형 계기판과 12.9인치 디스플레이, 미네랄 톤 소프트 패드 및 749L 2단 러기지"
+      ],
+      "surface": [
+        "<strong>그레이드별 CMF 분화:</strong> 동일 차체에서 그릴 패턴·범퍼 수지·내장 컬러(블랙/미네랄)로 성격을 완전히 분리"
+      ],
+      "meetingPoint": "도요타 글로벌 주력 SUV 6세대의 3트림 외장·내장 CMF 차별화 전략."
+    },
+    {
+      "id": "toyota-lcfj-2026",
+      "brandId": "toyota",
+      "photos": [
+        {
+          "src": "images/brands/toyota/toyota_lcfj_1.jpg",
+          "tag": "외관",
+          "label": "2026.05 출시 랜드크루저 FJ · 스모키 블루"
+        }
+      ],
+      "name": "랜드크루저 \"FJ\" (Land Cruiser FJ)",
+      "en": "COMPACT LADDER-FRAME 4WD · 2026.05 출시",
+      "category": "suv",
+      "date": "2026.05 출시",
+      "badge": "2026 완전신차",
+      "concept": "Freedom & Joy · 주사위 모티브의 콤팩트 바디 & 커스텀 여백 설계",
+      "news": "2026년 5월 14일 출시(450만 100엔). 250보다 350mm 짧은 4,575mm 전장에 2.7L 가솔린+래더프레임, 몰(MOLLE) 패널 등 커스터마이징 옵션을 대거 반영.",
+      "swatches": [
+        {
+          "name": "스모키 블루",
+          "color": "#4E6B82"
+        },
+        {
+          "name": "옥사이드 브론즈 / 애쉬",
+          "color": "#6E6254"
+        },
+        {
+          "name": "무광 블랙 분할 범퍼",
+          "color": "#1F2937"
+        }
+      ],
+      "cmfShort": "교체 쉬운 분할형 무광 범퍼 + 몰(MOLLE) 패널/데칼 커스터마이징 여백",
+      "exterior": [
+        "오프로드 파손 시 부분 교체가 쉬운 분할 코너 범퍼와 헤리티지 TOYOTA 레터링 그릴"
+      ],
+      "interior": [
+        "수평 기조 블랙 인테리어와 백도어·사이드 몰(MOLLE) 패널 확장성"
+      ],
+      "surface": [
+        "<strong>여백과 모듈러 CMF:</strong> 도장면을 줄이고 무광 사출 범퍼·데칼·기어 마운트 공간을 처음부터 설계에 포함"
+      ],
+      "meetingPoint": "2026년 5월 출시된 도요타 최대 화제작 — 교체형 무광 파츠와 커스텀 파츠 설계 참고."
+    }
+  ]
+}

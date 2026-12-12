@@ -1,0 +1,200 @@
+{
+  "id": "honda",
+  "name": "혼다",
+  "en": "HONDA",
+  "dna": {
+    "tag": "2025–2026 디자인 · CMF",
+    "pillars": [
+      {
+        "k": "Thin, Light & Wise",
+        "v": "얇고 가벼운 패키징 · 혼다 0 시리즈"
+      },
+      {
+        "k": "Unlimited Glide",
+        "v": "글라이더에서 온 수평 시야 · 프렐류드"
+      },
+      {
+        "k": "투톤 · 촉감 설계",
+        "v": "운전석/동승석 착좌감 분리 · 클라우드 그레인"
+      }
+    ],
+    "summary": "신형 프렐류드에서는 ‘둘이 함께 타는 글라이더’ 컨셉으로 화이트·딥블루 투톤과 구름 질감(Cloud-like) 합성피혁·하운드투스 체크를 선보였고, 혼다 0 시리즈(살룬·SUV)에서는 장식선과 크롬을 덜어낸 ‘Thin, Light, and Wise’ 미니멀 폼을 제시했습니다."
+  },
+  "models": [
+    {
+      "id": "honda-prelude-2026",
+      "brandId": "honda",
+      "photos": [
+        {
+          "src": "images/brands/honda/honda_prelude_1.jpg",
+          "tag": "실내",
+          "label": "화이트·딥블루 투톤 · 글라이더 윙 대시보드"
+        },
+        {
+          "src": "images/brands/honda/honda_prelude_2.jpg",
+          "tag": "외관",
+          "label": "2026 프렐류드 하이브리드 스포츠 쿠페"
+        }
+      ],
+      "name": "신형 프렐류드 (All-New Prelude)",
+      "en": "HYBRID SPORTS COUPE · 2025/2026",
+      "category": "concept",
+      "date": "2026 출시",
+      "badge": "스페셜티 쿠페",
+      "concept": "Unlimited Glide · 운전석(홀딩)과 동승석(릴렉스)의 경도와 볼스터를 나눈 데이트 카",
+      "news": "25년 만에 전동화(e:HEV + Honda S+ Shift)로 부활한 스페셜티 쿠페. 내장 디자이너와 CMF 디자이너가 협업해 글라이더의 부유감과 2인 탑승 감성을 구현.",
+      "swatches": [
+        {
+          "name": "클라우드 화이트 합성피혁",
+          "color": "#F3F4F6"
+        },
+        {
+          "name": "딥 네이비 투톤 인서트",
+          "color": "#1E3A5F"
+        },
+        {
+          "name": "1978 오마주 하운드투스",
+          "color": "#4B5563"
+        }
+      ],
+      "cmfShort": "구름 질감(Cloud-like) 깊은 시보 합성피혁 + 바이컬러 스티칭 & 자수 로고",
+      "exterior": [
+        "글라이더 날개처럼 낮고 매끈한 후드와 페데스탈 사이드미러로 탁 트인 전방 시야 확보"
+      ],
+      "interior": [
+        "운전석(단단하고 높은 사이드 볼스터)과 동승석(낮고 부드러운 볼스터)의 우레탄 경도를 다르게 설계",
+        "화이트/블루 또는 블랙/블루 투톤 테마 + 동승석 앞 대시보드 Prelude 자수"
+      ],
+      "surface": [
+        "<strong>클라우드 라이크 그레인:</strong> IP·콘솔·도어 암레스트에 깊은 입체 시보가 들어간 화이트 합성피혁 적용",
+        "<strong>헤리티지 하운드투스:</strong> 1978년 1세대 프렐류드를 기리는 체크 직물 시트 옵션"
+      ],
+      "meetingPoint": "운전석과 동승석의 촉감·경도를 다르게 세팅하고, 투톤 스티칭·자수 로고로 감성 품질을 끌어올린 CMF 사례입니다."
+    },
+    {
+      "id": "honda-insight-2026",
+      "brandId": "honda",
+      "photos": [
+        {
+          "src": "images/brands/honda/honda_insight_1.jpg",
+          "tag": "외관",
+          "label": "2026 신형 인사이트 · EV 크로스오버"
+        }
+      ],
+      "name": "신형 인사이트 (INSIGHT EV)",
+      "en": "EV CROSSOVER SUV · 2026.04 출시",
+      "category": "suv",
+      "date": "2026.04 출시",
+      "badge": "2026 신차",
+      "concept": "수평 기조 LED 엠블럼 & 그릴 램프 · 3,000대 한정 EV 크로스오버",
+      "news": "2026년 4월 17일 일본 정식 출시(550만 엔, WLTC 535km). 세단에서 크로스오버 EV로 완전 전환하며 아로마 디퓨저·앰비언트·블랙/화이트(한정) 인테리어 적용.",
+      "swatches": [
+        {
+          "name": "다이아몬드 더스트 펄",
+          "color": "#E2E8F0"
+        },
+        {
+          "name": "아쿠아 토파즈 메탈릭Ⅱ",
+          "color": "#5E8A9B"
+        },
+        {
+          "name": "블랙 / 리미티드 화이트 내장",
+          "color": "#1E293B"
+        }
+      ],
+      "cmfShort": "발광 LED 엠블럼 + 수평 12.8인치 디스플레이 + 광·음·향(아로마) 3감각 인테리어",
+      "exterior": [
+        "플래시 아우터 핸들과 LED 엠블럼·그릴 램프, 18인치 노이즈 리듀싱 휠 적용"
+      ],
+      "interior": [
+        "센터 콘솔 워크스루 구조 + 대시보드·도어 연동 LED 앰비언트 라이트"
+      ],
+      "surface": [
+        "<strong>한정판 화이트 내장 & 소프트 패드:</strong> Honda ON 전용 리미티드 화이트 트림과 벨리나 블랙+절삭 휠 조합"
+      ],
+      "meetingPoint": "혼다 2026년 최신 국내 EV 라인업의 상단 모델로, 엠블럼 라이팅과 실내 감성(아로마·조명) 배합 참고."
+    },
+    {
+      "id": "honda-superone-2026",
+      "brandId": "honda",
+      "photos": [
+        {
+          "src": "images/brands/honda/honda_superone_1.jpg",
+          "tag": "외관",
+          "label": "2026 Super-ONE · 소형 스포츠 EV"
+        }
+      ],
+      "name": "혼다 슈퍼원 (Super-ONE)",
+      "en": "COMPACT SPORT EV · 2026.05 출시",
+      "category": "kei",
+      "date": "2026.05 출시",
+      "badge": "2026 신차",
+      "concept": "부스트 바이올렛 펄 · BOOST 모드 가상 변속 & 블루 스티치 스포츠 캐빈",
+      "news": "2026년 5월 22일 출시(339만 200엔). N-ONE e: 기반 와이드 트레드 소형 스포츠 EV로, 가상 7단 변속 사운드와 트리플 미터·대형 리어 스포일러 탑재.",
+      "swatches": [
+        {
+          "name": "부스트 바이올렛 펄 × 블랙",
+          "color": "#5B3A82"
+        },
+        {
+          "name": "차지 옐로우 × 블랙",
+          "color": "#EAB308"
+        },
+        {
+          "name": "블루 스티치 스포츠 내장",
+          "color": "#2563EB"
+        }
+      ],
+      "cmfShort": "매트 벨리나 블랙+절삭 15인치 휠 + LED IP 라인 일루미네이션 + 블루 스티치",
+      "exterior": [
+        "오버펜더 와이드 트레드 차체와 대형 컬러 테일게이트 스포일러, 루프 투톤 마감"
+      ],
+      "interior": [
+        "트리플 미터 클러스터와 블루 스티치 가죽 스티어링, LED 대시 라인 조명"
+      ],
+      "surface": [
+        "<strong>바이올렛×블루 포인트 대비:</strong> 외장 보라색 펄과 실내 블루 스티치·LED 라인으로 스포티한 경쾌함 강조"
+      ],
+      "meetingPoint": "경차 기반 소형 EV에 고성능 감성을 입힌 최신 컬러·스티치·조명 적용 사례."
+    },
+    {
+      "id": "honda-alpha-2026",
+      "brandId": "honda",
+      "photos": [
+        {
+          "src": "images/brands/honda/honda_alpha_1.jpg",
+          "tag": "양산 공개",
+          "label": "혼다 알파 · 2026.12 세계 최초 공개"
+        }
+      ],
+      "name": "혼다 알파 (Honda ALPHA)",
+      "en": "COMPACT EV SUV · 2026.12 공개",
+      "category": "suv",
+      "date": "2026.12 공개",
+      "badge": "최신 공개",
+      "concept": "0 시리즈 전략 재편 후 살아남은 차세대 콤팩트 EV SUV (구 0 α)",
+      "news": "2026년 3월 0 살룬/SUV 개발 중단 후 12월 2일 양산형 세계 최초 공개(2027년 일본 출시 예정). 전후 풀와이드 라이트 바와 발광 H 마크 유지.",
+      "swatches": [
+        {
+          "name": "글레이셜 화이트 × 블랙 루프",
+          "color": "#F1F5F9"
+        },
+        {
+          "name": "블랙아웃 클래딩 & 필러",
+          "color": "#18181B"
+        }
+      ],
+      "cmfShort": "발광 신형 H 엠블럼 + 전후 일체형 블랙 글래스 램프 마스크 + 투톤 플로팅 루프",
+      "exterior": [
+        "전장 4,359mm 베젤급 체격에 최저지상고 220mm·풀와이드 시그니처 램프 적용"
+      ],
+      "interior": [
+        "51.3kWh LFP 배터리 기반의 얇은 플로어와 개방형 5인승 SUV 실내"
+      ],
+      "surface": [
+        "<strong>블랙 마스크 & 발광 엠블럼:</strong> 그릴을 대신하는 유광 블랙 페이스 안에 램프와 신형 H 로고를 통합"
+      ],
+      "meetingPoint": "2026년 12월 방금 공개된 혼다의 차세대 글로벌 EV 페이스 방향성."
+    }
+  ]
+}
