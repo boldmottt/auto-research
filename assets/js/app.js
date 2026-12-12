@@ -17,6 +17,9 @@ const compareBar = document.querySelector("#compare-bar");
 const compareCount = document.querySelector("#compare-count");
 const compareDialog = document.querySelector("#compare-dialog");
 const compareGrid = document.querySelector("#compare-grid");
+const detailDialog = document.querySelector("#detail-dialog");
+const detailTitle = document.querySelector("#detail-title");
+const detailContent = document.querySelector("#detail-content");
 const seoulDateFormatter = new Intl.DateTimeFormat("en-US", {
   timeZone: "Asia/Seoul",
   year: "numeric",
@@ -129,7 +132,7 @@ function cardTemplate(model, today) {
   const isCompared = state.compares.has(model.id);
   const addedToday = isAddedToday(model, today);
   return `
-    <article class="model-card">
+    <article class="model-card" tabindex="0" aria-label="상세 보기: ${escapeHtml(model.name)}">
       <div class="card-photo">
         ${photo ? `<img src="./${escapeHtml(photo.src)}" alt="${escapeHtml(photo.label || model.name)}" loading="lazy" />` : ""}
         <div class="card-actions">
@@ -166,6 +169,19 @@ function renderModels() {
   const today = todayInSeoul();
   grid.innerHTML = models.map((model) => cardTemplate(model, today)).join("");
 
+  grid.querySelectorAll(".model-card").forEach((card, index) => {
+    const model = models[index];
+    card.addEventListener("click", (event) => {
+      if (event.target.closest("button, a")) return;
+      openModelDetail(model);
+    });
+    card.addEventListener("keydown", (event) => {
+      if (event.target !== card || !["Enter", " "].includes(event.key)) return;
+      event.preventDefault();
+      openModelDetail(model);
+    });
+  });
+
   grid.querySelectorAll(".scrap").forEach((button) => button.addEventListener("click", () => {
     const id = button.dataset.id;
     state.scraps.has(id) ? state.scraps.delete(id) : state.scraps.add(id);
@@ -180,6 +196,95 @@ function renderModels() {
     renderModels();
     renderCompareBar();
   }));
+}
+
+function richText(value = "") {
+  return escapeHtml(value)
+    .replace(/&lt;strong&gt;/gi, "<strong>")
+    .replace(/&lt;\/strong&gt;/gi, "</strong>");
+}
+
+function detailSection(title, content) {
+  if (!content || (Array.isArray(content) && content.length === 0)) return "";
+  const body = Array.isArray(content)
+    ? `<ul>${content.map((item) => `<li>${richText(item)}</li>`).join("")}</ul>`
+    : `<p>${richText(content)}</p>`;
+  return `<section class="detail-section"><h3>${title}</h3>${body}</section>`;
+}
+
+function openModelDetail(model) {
+  detailTitle.textContent = model.name;
+  const photos = model.photos || [];
+  detailContent.innerHTML = `
+    <div class="detail-gallery">
+      <div class="detail-photo-view" id="detail-photo-view">
+        <img id="detail-main-image" alt="" />
+        ${photos.length > 1 ? `
+          <span class="detail-photo-count" id="detail-photo-count"></span>
+          <button type="button" class="detail-prev" aria-label="이전 사진">‹</button>
+          <button type="button" class="detail-next" aria-label="다음 사진">›</button>` : ""}
+      </div>
+      <p class="detail-caption" id="detail-caption"></p>
+      <div class="detail-thumbnails" id="detail-thumbnails" aria-label="사진 목록"></div>
+    </div>
+    <div class="detail-copy">
+      <div class="detail-meta">${escapeHtml(model.brandName || model.brandId || "")} · ${escapeHtml(model.badge || model.category || "")} · ${escapeHtml(model.collectedAt || model.date || "")}</div>
+      ${model.en ? `<p class="detail-subtitle">${escapeHtml(model.en)}</p>` : ""}
+      ${model.tags?.length ? `<div class="detail-tags">${model.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}</div>` : ""}
+      ${model.swatches?.length ? `
+        <section class="detail-section"><h3>컬러 팔레트</h3>
+          <div class="detail-swatches">${model.swatches.map((swatch) => `
+            <div class="detail-swatch"><span class="swatch" style="background:${escapeHtml(swatch.color)}"></span><span>${escapeHtml(swatch.name)}</span></div>
+          `).join("")}</div>
+        </section>` : ""}
+      ${detailSection("디자인 콘셉트", model.concept)}
+      ${detailSection("뉴스 요약", model.news)}
+      ${detailSection("CMF 요약", model.cmfShort)}
+      ${detailSection("외관", model.exterior)}
+      ${detailSection("실내", model.interior)}
+      ${detailSection("소재 · 마감", model.surface)}
+      ${detailSection("미팅 포인트", model.meetingPoint)}
+      ${model.sourceUrl ? `<a class="detail-source" href="${escapeHtml(model.sourceUrl)}" target="_blank" rel="noopener">원문 기사 보기 ↗</a>` : ""}
+    </div>
+  `;
+  detailDialog.classList.remove("zoomed");
+  renderDetailPhotos(photos, 0);
+  if (!detailDialog.open) detailDialog.showModal();
+}
+
+function renderDetailPhotos(photos, index) {
+  const image = detailContent.querySelector("#detail-main-image");
+  if (!image || photos.length === 0) {
+    const gallery = detailContent.querySelector(".detail-gallery");
+    if (gallery) gallery.innerHTML = '<div class="detail-no-photo">사진이 등록되지 않았습니다</div>';
+    return;
+  }
+
+  const photo = photos[index];
+  image.src = `./${photo.src}`;
+  image.alt = photo.label || "";
+  detailContent.querySelector("#detail-caption").textContent = photo.label || photo.tag || "";
+
+  const count = detailContent.querySelector("#detail-photo-count");
+  if (count) count.textContent = `${index + 1} / ${photos.length}`;
+
+  const thumbnails = detailContent.querySelector("#detail-thumbnails");
+  thumbnails.innerHTML = photos.map((item, photoIndex) => `
+    <button class="detail-thumbnail${photoIndex === index ? " active" : ""}" type="button" data-photo-index="${photoIndex}" aria-label="${escapeHtml(item.tag || "사진")} ${photoIndex + 1}">
+      <img src="./${escapeHtml(item.src)}" alt="" loading="lazy" />
+      <span>${escapeHtml(item.tag || `사진 ${photoIndex + 1}`)}</span>
+    </button>
+  `).join("");
+  thumbnails.querySelectorAll(".detail-thumbnail").forEach((button) => {
+    button.addEventListener("click", () => renderDetailPhotos(photos, Number(button.dataset.photoIndex)));
+  });
+
+  detailContent.querySelector(".detail-prev")?.addEventListener("click", () => {
+    renderDetailPhotos(photos, (index - 1 + photos.length) % photos.length);
+  });
+  detailContent.querySelector(".detail-next")?.addEventListener("click", () => {
+    renderDetailPhotos(photos, (index + 1) % photos.length);
+  });
 }
 
 function renderCompareBar() {
@@ -246,4 +351,21 @@ document.querySelector("#compare-open").addEventListener("click", () => {
 });
 
 document.querySelector("#compare-close").addEventListener("click", () => compareDialog.close());
+document.querySelector("#detail-close").addEventListener("click", () => detailDialog.close());
+detailDialog.addEventListener("click", (event) => {
+  if (event.target === detailDialog) detailDialog.close();
+});
+detailDialog.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft") {
+    event.preventDefault();
+    detailContent.querySelector(".detail-prev")?.click();
+  }
+  if (event.key === "ArrowRight") {
+    event.preventDefault();
+    detailContent.querySelector(".detail-next")?.click();
+  }
+});
+detailContent.addEventListener("click", (event) => {
+  if (event.target.matches("#detail-main-image")) detailDialog.classList.toggle("zoomed");
+});
 init();
