@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111214" />
+    <meta name="description" content="완성차 CMF · 신차 디자인 아카이브" />
+    <title>CMF Archive</title>
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark">CMF</span>
+        <div>
+          <strong>자동차 디자인 아카이브</strong>
+          <small>OEM COLOR · MATERIAL · FINISH</small>
+        </div>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="테마 전환">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </header>
+
+    <main>
+      <nav class="brand-strip" id="brand-strip" aria-label="브랜드 필터"></nav>
+
+      <section class="controls" aria-label="검색 및 필터">
+        <label class="search">
+          <span class="sr-only">키워드 검색</span>
+          <input id="search-input" type="search" placeholder="차종, 소재, 공법 검색" autocomplete="off" />
+        </label>
+        <div class="chips" id="category-chips">
+          <button class="chip active" type="button" data-category="all">전체</button>
+          <button class="chip" type="button" data-category="suv">SUV</button>
+          <button class="chip" type="button" data-category="sedan">세단</button>
+          <button class="chip" type="button" data-category="ev">EV·콘셉트</button>
+          <button class="chip" type="button" data-category="material">소재·트렌드</button>
+          <button class="chip" type="button" data-category="scrap">⭐ 스크랩</button>
+        </div>
+      </section>
+
+      <section class="dna-banner" id="dna-banner" hidden></section>
+      <section class="model-grid" id="model-grid" aria-live="polite"></section>
+    </main>
+
+    <div class="compare-bar" id="compare-bar" hidden>
+      <span id="compare-count">0개 선택</span>
+      <button id="compare-open" type="button">비교하기</button>
+    </div>
+
+    <dialog class="compare-dialog" id="compare-dialog">
+      <div class="dialog-head">
+        <h2>CMF 비교</h2>
+        <button id="compare-close" type="button" aria-label="닫기">×</button>
+      </div>
+      <div class="compare-grid" id="compare-grid"></div>
+    </dialog>
+
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>

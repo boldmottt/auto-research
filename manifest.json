@@ -1,0 +1,17 @@
+{
+  "name": "CMF Archive",
+  "short_name": "CMF Archive",
+  "description": "완성차 CMF · 신차 디자인 아카이브",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111214",
+  "theme_color": "#111214",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

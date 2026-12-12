@@ -1,0 +1,10 @@
+{
+  "updatedAt": null,
+  "brands": [
+    {
+      "id": "all",
+      "name": "전체",
+      "type": "virtual"
+    }
+  ]
+}

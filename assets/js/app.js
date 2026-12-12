@@ -1,0 +1,220 @@
+const state = {
+  manifest: null,
+  brands: [],
+  selectedBrand: "all",
+  category: "all",
+  query: "",
+  scraps: new Set(JSON.parse(localStorage.getItem("cmf-scraps") || "[]")),
+  compares: new Set(),
+  theme: localStorage.getItem("cmf-theme"),
+};
+
+const strip = document.querySelector("#brand-strip");
+const grid = document.querySelector("#model-grid");
+const dna = document.querySelector("#dna-banner");
+const searchInput = document.querySelector("#search-input");
+const compareBar = document.querySelector("#compare-bar");
+const compareCount = document.querySelector("#compare-count");
+const compareDialog = document.querySelector("#compare-dialog");
+const compareGrid = document.querySelector("#compare-grid");
+
+async function loadJson(path) {
+  const response = await fetch(path, { cache: "no-store" });
+  if (!response.ok) throw new Error(`Unable to load ${path}`);
+  return response.json();
+}
+
+function escapeHtml(value = "") {
+  const element = document.createElement("span");
+  element.textContent = String(value);
+  return element.innerHTML;
+}
+
+function allModels() {
+  return state.brands.flatMap((brand) => (brand.models || []).map((model) => ({ ...model, brandName: brand.name })));
+}
+
+function renderBrandStrip() {
+  const models = allModels();
+  const tabs = [
+    { id: "all", name: "전체", count: models.length },
+    ...state.manifest.brands.filter((brand) => brand.id !== "all").map((brand) => ({
+      id: brand.id,
+      name: brand.name,
+      count: (state.brands.find((item) => item.id === brand.id)?.models || []).length,
+    })),
+  ];
+
+  strip.replaceChildren(...tabs.map((tab) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `brand-tab${state.selectedBrand === tab.id ? " active" : ""}`;
+    button.dataset.brand = tab.id;
+    button.innerHTML = `${escapeHtml(tab.name)} <b>${tab.count}</b>`;
+    button.addEventListener("click", () => {
+      state.selectedBrand = tab.id;
+      renderBrandStrip();
+      renderDna();
+      renderModels();
+    });
+    return button;
+  }));
+}
+
+function renderDna() {
+  if (state.selectedBrand === "all") {
+    dna.hidden = true;
+    return;
+  }
+  const brand = state.brands.find((item) => item.id === state.selectedBrand);
+  if (!brand?.dna) {
+    dna.hidden = true;
+    return;
+  }
+  dna.hidden = false;
+  dna.innerHTML = `
+    <p class="dna-summary">${escapeHtml(brand.dna.summary || "")}</p>
+    ${(brand.dna.pillars || []).slice(0, 3).map((pillar) => `
+      <div class="dna-pillar"><strong>${escapeHtml(pillar.k)}</strong><span>${escapeHtml(pillar.v)}</span></div>
+    `).join("")}
+  `;
+}
+
+function matches(model) {
+  if (state.selectedBrand !== "all" && model.brandId !== state.selectedBrand) return false;
+  if (state.category === "scrap" && !state.scraps.has(model.id)) return false;
+  if (state.category !== "all" && state.category !== "scrap") {
+    if (state.category === "ev" && !["ev", "concept"].includes(model.category)) return false;
+    if (state.category !== "ev" && model.category !== state.category) return false;
+  }
+  if (!state.query) return true;
+  const searchable = [
+    model.name, model.en, model.cmfShort, model.concept, model.news, model.meetingPoint,
+    ...(model.tags || []), ...(model.exterior || []), ...(model.interior || []),
+    ...(model.surface || []), ...(model.swatches || []).map((swatch) => swatch.name),
+  ].join(" ").toLowerCase();
+  return searchable.includes(state.query.toLowerCase());
+}
+
+function cardTemplate(model) {
+  const photo = model.photos?.[0];
+  const swatches = (model.swatches || []).map((swatch) =>
+    `<span class="swatch" title="${escapeHtml(swatch.name)}" style="background:${escapeHtml(swatch.color)}"></span>`
+  ).join("");
+  const isScrapped = state.scraps.has(model.id);
+  const isCompared = state.compares.has(model.id);
+  return `
+    <article class="model-card">
+      <div class="card-photo">
+        ${photo ? `<img src="./${escapeHtml(photo.src)}" alt="${escapeHtml(photo.label || model.name)}" loading="lazy" />` : ""}
+        <div class="card-actions">
+          <button class="icon-button scrap" type="button" data-id="${escapeHtml(model.id)}" aria-label="스크랩">${isScrapped ? "★" : "☆"}</button>
+          <button class="icon-button compare" type="button" data-id="${escapeHtml(model.id)}" aria-label="비교 담기">${isCompared ? "✓" : "+"}</button>
+        </div>
+        ${(model.photos?.length || 0) > 1 ? `<span class="photo-count">+${model.photos.length - 1}</span>` : ""}
+      </div>
+      <div class="card-body">
+        <div class="card-meta"><span>${escapeHtml(model.brandName || model.brandId)}</span><span>·</span><span>${escapeHtml(model.category)}</span></div>
+        <h2>${escapeHtml(model.name)}</h2>
+        <div class="card-date">${escapeHtml(model.date || model.collectedAt || "")}</div>
+        <p class="cmf-short">${escapeHtml(model.cmfShort || "")}</p>
+        <div class="swatches">${swatches}</div>
+        ${model.sourceUrl ? `<a class="card-link" href="${escapeHtml(model.sourceUrl)}" target="_blank" rel="noopener">원문 보도자료 ↗</a>` : ""}
+      </div>
+    </article>
+  `;
+}
+
+function renderModels() {
+  const models = allModels().filter(matches);
+  if (!models.length) {
+    grid.innerHTML = `
+      <div class="empty">
+        <div><strong>아직 등록된 데이터가 없습니다</strong>
+        <span>JSON 또는 이미지가 추가되면 이곳에 표시됩니다.</span></div>
+      </div>`;
+    return;
+  }
+  grid.innerHTML = models.map(cardTemplate).join("");
+
+  grid.querySelectorAll(".scrap").forEach((button) => button.addEventListener("click", () => {
+    const id = button.dataset.id;
+    state.scraps.has(id) ? state.scraps.delete(id) : state.scraps.add(id);
+    localStorage.setItem("cmf-scraps", JSON.stringify([...state.scraps]));
+    renderModels();
+  }));
+
+  grid.querySelectorAll(".compare").forEach((button) => button.addEventListener("click", () => {
+    const id = button.dataset.id;
+    if (state.compares.has(id)) state.compares.delete(id);
+    else if (state.compares.size < 3) state.compares.add(id);
+    renderModels();
+    renderCompareBar();
+  }));
+}
+
+function renderCompareBar() {
+  compareCount.textContent = `${state.compares.size}개 선택`;
+  compareBar.hidden = state.compares.size === 0;
+}
+
+async function init() {
+  applyTheme();
+  try {
+    state.manifest = await loadJson("./data/manifest.json");
+    const brandEntries = (state.manifest.brands || []).filter((brand) => brand.file);
+    for (const brand of brandEntries) {
+      try { state.brands.push(await loadJson(`./${brand.file}`)); }
+      catch (error) { console.warn(error); }
+    }
+  } catch (error) {
+    state.manifest = { updatedAt: null, brands: [{ id: "all", name: "전체", type: "virtual" }] };
+    console.warn(error);
+  }
+  renderBrandStrip();
+  renderDna();
+  renderModels();
+  renderCompareBar();
+}
+
+function applyTheme() {
+  if (state.theme) document.documentElement.dataset.theme = state.theme;
+}
+
+document.querySelector("#theme-toggle").addEventListener("click", () => {
+  const current = document.documentElement.dataset.theme;
+  state.theme = current === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = state.theme;
+  localStorage.setItem("cmf-theme", state.theme);
+});
+
+searchInput.addEventListener("input", () => {
+  state.query = searchInput.value.trim();
+  renderModels();
+});
+
+document.querySelector("#category-chips").addEventListener("click", (event) => {
+  const chip = event.target.closest(".chip");
+  if (!chip) return;
+  document.querySelectorAll(".chip").forEach((item) => item.classList.remove("active"));
+  chip.classList.add("active");
+  state.category = chip.dataset.category;
+  renderModels();
+});
+
+document.querySelector("#compare-open").addEventListener("click", () => {
+  const models = allModels().filter((model) => state.compares.has(model.id));
+  compareGrid.innerHTML = models.map((model) => `
+    <article class="compare-item">
+      <h3>${escapeHtml(model.name)}</h3>
+      <p>${escapeHtml(model.cmfShort || "")}</p>
+      <p><strong>외관</strong><br>${(model.exterior || []).map(escapeHtml).join("<br>")}</p>
+      <p><strong>실내</strong><br>${(model.interior || []).map(escapeHtml).join("<br>")}</p>
+      <p><strong>미팅 포인트</strong><br>${escapeHtml(model.meetingPoint || "")}</p>
+    </article>
+  `).join("");
+  compareDialog.showModal();
+});
+
+document.querySelector("#compare-close").addEventListener("click", () => compareDialog.close());
+init();
