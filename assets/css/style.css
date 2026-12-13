@@ -84,6 +84,30 @@ button { cursor: pointer; }
 
 main { max-width: 1180px; margin: 0 auto; padding: 18px 16px 96px; }
 
+.view-tabs {
+  display: flex;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 16px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-2);
+}
+.view-tab {
+  min-height: 38px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 600;
+}
+.view-tab.active { background: var(--accent); color: white; }
+.view-tab b { margin-left: 4px; font: 11px JetBrains Mono, monospace; opacity: 0.78; }
+.brand-strip[hidden], .chips[hidden] { display: none; }
+
 .brand-strip {
   display: flex;
   gap: 8px;

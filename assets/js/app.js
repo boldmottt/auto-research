@@ -1,6 +1,8 @@
 const state = {
   manifest: null,
   brands: [],
+  briefBrandIds: new Set(),
+  view: location.hash === "#cmf-news" ? "cmf-news" : "archive",
   selectedBrand: "all",
   category: "all",
   query: "",
@@ -10,6 +12,9 @@ const state = {
 };
 
 const strip = document.querySelector("#brand-strip");
+const viewTabs = document.querySelector("#view-tabs");
+const cmfNewsCount = document.querySelector("#cmf-news-count");
+const categoryChips = document.querySelector("#category-chips");
 const grid = document.querySelector("#model-grid");
 const dna = document.querySelector("#dna-banner");
 const searchInput = document.querySelector("#search-input");
@@ -43,8 +48,23 @@ function allModels() {
   return state.brands.flatMap((brand) => (brand.models || []).map((model) => ({ ...model, brandName: brand.name })));
 }
 
+// CMF 뉴스: manifest에 등록된 모든 brief(data/brief/YYYY-MM.json) 항목 중
+// category가 cmf인 것만 모은다. 다음 달 brief 파일이 manifest에 추가되면 자동 반영된다.
+function cmfNewsModels() {
+  return state.brands
+    .filter((brand) => state.briefBrandIds.has(brand.id))
+    .flatMap((brand) => (brand.models || [])
+      .filter((model) => model.category === "cmf")
+      .map((model) => ({ ...model, brandName: "CMF 뉴스" })));
+}
+
+function photoSrc(src = "") {
+  return /^https?:\/\//.test(src) ? src : `./${src}`;
+}
+
 function updateTimestamp(model) {
-  const timestamp = Date.parse(model.collectedAt || model.updatedAt || model.date || "");
+  const raw = model.collectedAt || model.updatedAt || model.date || "";
+  const timestamp = Date.parse(String(raw).replace(/\.(?=\d{2}\b)/g, "-"));
   return Number.isNaN(timestamp) ? 0 : timestamp;
 }
 
@@ -108,11 +128,15 @@ function renderDna() {
 }
 
 function matches(model) {
-  if (state.selectedBrand !== "all" && model.brandId !== state.selectedBrand) return false;
-  if (state.category === "scrap" && !state.scraps.has(model.id)) return false;
-  if (state.category !== "all" && state.category !== "scrap") {
-    if (state.category === "ev" && !["ev", "concept"].includes(model.category)) return false;
-    if (state.category !== "ev" && model.category !== state.category) return false;
+  if (state.view === "cmf-news") {
+    if (!state.query) return true;
+  } else {
+    if (state.selectedBrand !== "all" && model.brandId !== state.selectedBrand) return false;
+    if (state.category === "scrap" && !state.scraps.has(model.id)) return false;
+    if (state.category !== "all" && state.category !== "scrap") {
+      if (state.category === "ev" && !["ev", "concept"].includes(model.category)) return false;
+      if (state.category !== "ev" && model.category !== state.category) return false;
+    }
   }
   if (!state.query) return true;
   const searchable = [
@@ -134,7 +158,7 @@ function cardTemplate(model, today) {
   return `
     <article class="model-card" tabindex="0" aria-label="상세 보기: ${escapeHtml(model.name)}">
       <div class="card-photo">
-        ${photo ? `<img src="./${escapeHtml(photo.src)}" alt="${escapeHtml(photo.label || model.name)}" loading="lazy" />` : ""}
+        ${photo ? `<img src="${escapeHtml(photoSrc(photo.src))}" alt="${escapeHtml(photo.label || model.name)}" loading="lazy" />` : ""}
         <div class="card-actions">
           <button class="icon-button scrap" type="button" data-id="${escapeHtml(model.id)}" aria-label="스크랩">${isScrapped ? "★" : "☆"}</button>
           <button class="icon-button compare" type="button" data-id="${escapeHtml(model.id)}" aria-label="비교 담기">${isCompared ? "✓" : "+"}</button>
@@ -156,8 +180,24 @@ function cardTemplate(model, today) {
   `;
 }
 
+function renderView() {
+  const isCmfNews = state.view === "cmf-news";
+  viewTabs.querySelectorAll(".view-tab").forEach((tab) => {
+    const active = tab.dataset.view === state.view;
+    tab.classList.toggle("active", active);
+    tab.setAttribute("aria-pressed", String(active));
+  });
+  cmfNewsCount.textContent = cmfNewsModels().length || "";
+  strip.hidden = isCmfNews;
+  categoryChips.hidden = isCmfNews;
+  if (isCmfNews) dna.hidden = true;
+  else renderDna();
+  renderModels();
+}
+
 function renderModels() {
-  const models = allModels().filter(matches).sort((a, b) => updateTimestamp(b) - updateTimestamp(a));
+  const source = state.view === "cmf-news" ? cmfNewsModels() : allModels();
+  const models = source.filter(matches).sort((a, b) => updateTimestamp(b) - updateTimestamp(a));
   if (!models.length) {
     grid.innerHTML = `
       <div class="empty">
@@ -261,7 +301,7 @@ function renderDetailPhotos(photos, index) {
   }
 
   const photo = photos[index];
-  image.src = `./${photo.src}`;
+  image.src = photoSrc(photo.src);
   image.alt = photo.label || "";
   detailContent.querySelector("#detail-caption").textContent = photo.label || photo.tag || "";
 
@@ -271,7 +311,7 @@ function renderDetailPhotos(photos, index) {
   const thumbnails = detailContent.querySelector("#detail-thumbnails");
   thumbnails.innerHTML = photos.map((item, photoIndex) => `
     <button class="detail-thumbnail${photoIndex === index ? " active" : ""}" type="button" data-photo-index="${photoIndex}" aria-label="${escapeHtml(item.tag || "사진")} ${photoIndex + 1}">
-      <img src="./${escapeHtml(item.src)}" alt="" loading="lazy" />
+      <img src="${escapeHtml(photoSrc(item.src))}" alt="" loading="lazy" />
       <span>${escapeHtml(item.tag || `사진 ${photoIndex + 1}`)}</span>
     </button>
   `).join("");
@@ -297,6 +337,9 @@ async function init() {
   try {
     state.manifest = await loadJson("./data/manifest.json");
     const brandEntries = (state.manifest.brands || []).filter((brand) => brand.file);
+    state.briefBrandIds = new Set(
+      brandEntries.filter((brand) => brand.file.startsWith("data/brief/")).map((brand) => brand.id)
+    );
     for (const brand of brandEntries) {
       try { state.brands.push(await loadJson(`./${brand.file}`)); }
       catch (error) { console.warn(error); }
@@ -306,8 +349,7 @@ async function init() {
     console.warn(error);
   }
   renderBrandStrip();
-  renderDna();
-  renderModels();
+  renderView();
   renderCompareBar();
 }
 
@@ -320,6 +362,14 @@ document.querySelector("#theme-toggle").addEventListener("click", () => {
   state.theme = current === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = state.theme;
   localStorage.setItem("cmf-theme", state.theme);
+});
+
+viewTabs.addEventListener("click", (event) => {
+  const tab = event.target.closest(".view-tab");
+  if (!tab || tab.dataset.view === state.view) return;
+  state.view = tab.dataset.view;
+  history.replaceState(null, "", state.view === "cmf-news" ? "#cmf-news" : location.pathname);
+  renderView();
 });
 
 searchInput.addEventListener("input", () => {
