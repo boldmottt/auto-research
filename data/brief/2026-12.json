@@ -22,6 +22,109 @@
   },
   "models": [
     {
+      "id": "brief-lexus-tz450e-1221",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/brief_lexus_tz450e_1221.jpg",
+          "tag": "외관",
+          "label": "렉서스 TZ450e — 신규 외장 Shaded Ivy"
+        }
+      ],
+      "name": "렉서스 첫 3열 전기 SUV 'TZ450e' 출시…신규 외장 Shaded Ivy·시코쿠 포지드 뱀부 내장",
+      "en": "LEXUS TZ450e · 2026.12.20",
+      "category": "launch",
+      "date": "2026.12.21",
+      "badge": "신차 · 3열 전기 SUV (글로벌)",
+      "concept": "3열 성인 탑승까지 겨냥한 'Driving Lounge' 콘셉트에 신규 외장 Shaded Ivy와 시코쿠산 포지드 뱀부(Forged Bamboo) 마감을 결합한 플래그십",
+      "news": "렉서스가 브랜드 첫 3열 배터리 전기 SUV 'TZ450e'를 미국 시장에서 판매 개시했습니다(프리미엄 $64,050 / 투어링 $72,050 / 럭셔리 $80,550). 전장 5,100mm·휠베이스 3,050mm에 DIRECT4 AWD(308마력)를 기본 탑재했고, 76.96kWh(EPA 253마일)와 95.82kWh(315마일) 두 가지 배터리로 운영됩니다. 12월 프리미엄 트림 인도가 시작됐으며 투어링·럭셔리는 2027년 초 합류 예정입니다.",
+      "cmfShort": "신규 외장 'Shaded Ivy' 포함 6색, 버치(Birch)·에이콘(Acorn)·블랙/대플 그레이 3종 실내 팔레트, 시코쿠 섬 포지드 뱀부 내장 트림·스마트키",
+      "exterior": [
+        "<strong>신규 외장 Shaded Ivy:</strong> 스핀들 바디 위 기하학 그래픽과 저채도 올리브-그린 톤의 신규 Shaded Ivy를 포함한 6색 팔레트",
+        "<strong>공력 디테일:</strong> 세미 플러시 도어 핸들과 언더바디 핀으로 공기저항계수 0.27 달성"
+      ],
+      "interior": [
+        "<strong>실내 팔레트 3종:</strong> 밝은 톤의 Birch, 따뜻한 브라운의 Acorn, 모노톤 대비의 Black & Dapple Gray 구성",
+        "<strong>포지드 뱀부(Forged Bamboo):</strong> 시코쿠 섬에서 조달한 대나무 압착 복합 소재를 캐빈 트림뿐 아니라 스마트키 하우징까지 동일 적용"
+      ],
+      "surface": [
+        "저채도 메탈릭 그린(Shaded Ivy)은 사출 범퍼·도어 핸들 커버와 차체 패널 간 입자 플립·톤 매칭이 핵심 관리 포인트",
+        "천연 대나무 기반 포지드 뱀부는 햇빛·고온 장기 노출 시 황변·명도 변화와 표면 촉감(저광택 코팅) 일관성 확보가 관건"
+      ],
+      "meetingPoint": "내장 핵심 트림 소재(포지드 뱀부)를 스마트키까지 확장해 '첫 접점'부터 소재 서사를 통일한 CMF 설계를 참고할 만합니다.",
+      "swatches": [
+        {
+          "name": "Shaded Ivy",
+          "color": "#4F5343"
+        },
+        {
+          "name": "Birch",
+          "color": "#DDD6C9"
+        },
+        {
+          "name": "Acorn",
+          "color": "#7A5B47"
+        },
+        {
+          "name": "Forged Bamboo",
+          "color": "#B39268"
+        }
+      ],
+      "tags": [
+        "렉서스",
+        "TZ450e",
+        "전기SUV",
+        "ShadedIvy",
+        "포지드뱀부"
+      ],
+      "sourceUrl": "https://dlmag.com/lexus-tz450e-three-row-electric-suv-prices/"
+    },
+    {
+      "id": "brief-tianan-celux-cmf-1221",
+      "brandId": "brief-2026-12",
+      "photos": [],
+      "name": "텐안 고분자 'CELUX 윤시' 초소프트 내장 가죽, 2026 국제 CMF 디자인 어워드 수상",
+      "en": "TIANAN CELUX INTERIOR LEATHER · 2026.12.20",
+      "category": "cmf",
+      "date": "2026.12.21",
+      "badge": "CMF · 내장 소재 (중국)",
+      "concept": "고명도(High-L) 화이트·비비드 컬러 내장재의 열·광 황변을 억제한 4층 복합 구조 초소프트 인조가죽",
+      "news": "중국 텐안 고분자(TianAn Polymer)의 자동차 내장용 초소프트 인조가죽 'CELUX 윤시(云皙)' 시리즈가 2026 국제 CMF 디자인 어워드(선전, 10주년)를 수상했습니다. 시트·도어트림·인스트루먼트 패널·스티어링 휠 등 주요 내장 부위에 적용 가능하며 진공성형·래핑·봉제 공정을 모두 지원합니다. 기존 제품 대비 유연도가 약 40% 향상됐다고 자사 CNAS 인증 랩 테스트 결과를 밝혔습니다.",
+      "cmfShort": "고명도 밝은 색·비비드 컬러 전용 4층 복합 구조(친피부 수성 표층·치밀층·발포층·고강도 기포층), 내열·항황변 코팅",
+      "exterior": [],
+      "interior": [
+        "<strong>적용 부위:</strong> 시트, 도어 패널, 대시보드, 스티어링 휠 등 밝은 톤 실내 전반",
+        "<strong>공정 호환성:</strong> 진공성형(진공압착), 래핑(감싸기), 봉제 공정 대응"
+      ],
+      "surface": [
+        "특수 복합 안정화 시스템으로 PVC 분자 사슬 분해와 아민계 황변을 지연하고, 아크릴 개질 수지+나노 롤코팅으로 고내열 보호층 구현",
+        "자사 시험 기준 유연도 약 40% 향상, 저취·저VOC 지향(내마모·오염 제거 성능의 장기 실차 검증 필요)"
+      ],
+      "meetingPoint": "밝은 톤(화이트·베이지·파스텔) 시트/도어 내장재 수요가 커지는 가운데, 열·스펀지 복합 환경의 항황변 성능과 소프트 터치를 동시에 겨냥한 소재 솔루션입니다.",
+      "swatches": [
+        {
+          "name": "Cloud Ivory",
+          "color": "#EFECE5"
+        },
+        {
+          "name": "Porcelain Beige",
+          "color": "#E2D7C6"
+        },
+        {
+          "name": "Mist Grey",
+          "color": "#C9CDD0"
+        }
+      ],
+      "tags": [
+        "CMF어워드",
+        "내장가죽",
+        "항황변",
+        "고명도",
+        "텐안고분자"
+      ],
+      "sourceUrl": "https://field.10jqka.com.cn/20261220/c683066047.shtml"
+    },
+    {
       "id": "brief-nio-et5t-1220",
       "brandId": "brief-2026-12",
       "photos": [
