@@ -21,6 +21,7 @@ function validatePhotoPaths(json, sourcePath) {
         errors.push(`${sourcePath}: model "${model.id}" has a photo without src`);
         continue;
       }
+      if (/^https?:\/\//.test(photo.src)) continue;
       if (!existsSync(join(root, photo.src))) {
         errors.push(`${sourcePath}: missing image "${photo.src}" for model "${model.id}"`);
       }
