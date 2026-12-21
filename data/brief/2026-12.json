@@ -22,6 +22,179 @@
   },
   "models": [
     {
+      "id": "brief-genesis-g90-fl-1222",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/genesis-g90-fl-1.jpg",
+          "tag": "외관",
+          "label": "제네시스 더 뉴 G90 외관 디자인"
+        }
+      ],
+      "name": "제네시스 '더 뉴 G90', 18인치 슬라이더블 OLED 호환 검증으로 출시 한 달 연기 (2027년 1월)",
+      "en": "GENESIS THE NEW G90 · LAUNCH DELAYED TO JAN 2027",
+      "category": "launch",
+      "date": "2026.12.22",
+      "badge": "신차 · 플래그십 세단 (일정 조정)",
+      "concept": "대각선 46% 이상 확대된 18인치대 플렉시블 OLED를 사용하지 않을 때 대시보드 안으로 말아 숨기는 슬라이더블 콕핏 — 물리 구동계와 차량 SW 통합 완성도가 핵심",
+      "news": "제네시스가 당초 12월 출시를 예고했던 플래그십 세단 '더 뉴 G90' 부분변경 모델의 양산·출시 시점을 2027년 1월로 한 달 연기했습니다. 업계는 약 5년 만의 부분변경에서 처음 도입되는 18인치대 '말리는 화면(슬라이더블 OLED)' 디스플레이와 차량 전장·SW 간 호환성 검증에 시간이 더 소요된 것으로 보고 있습니다. 유연한 플라스틱 기판 기반 OLED 패널을 모터·기어장치·위치 센서로 전개·수납하며, 특히 수납 상태에서 시동 직후 후진 기어를 넣었을 때 후방카메라 신호와 화면 전개가 지연 없이 연동되는지가 핵심 검증 대상입니다.",
+      "cmfShort": "수납형 18인치대 플렉시블 OLED와 대시보드 틈새(파팅라인)·트림 정합성, 비노출 시 절제된 수평 우드·메탈·가죽 인테리어 무드 유지",
+      "exterior": [
+        "<strong>플래그십 부분변경 프로포션:</strong> 12월 10일 내·외장 디자인을 선공개했으며, 기존 G90 단산 공문 기준 2027년 1월부터 신규 양산에 돌입합니다"
+      ],
+      "interior": [
+        "<strong>18인치대 슬라이더블 OLED:</strong> 기존 12.3인치 LCD 대비 대각선 크기를 46% 이상 확대하면서도, 미사용 시 대시보드 내부로 곡면 수납해 시각적 소음을 줄입니다",
+        "<strong>구동계·전장 연동:</strong> 모터·기어·위치 센서·SW 제어 신호가 맞물려 후진 기어 입력 즉시 화면 전개와 후방 영상 출력이 동시에 이뤄져야 합니다"
+      ],
+      "surface": [
+        "수납형 디스플레이가 지나가는 대시보드 상단 개구부의 마모·스크래치 방지 코팅과 틈새(갭·단차) 일관성 확보가 필수입니다",
+        "화면 비노출 시 실내 소재(가죽·우드·알루미늄)의 톤 연속성을 유지해야 플래그십 정숙감이 살아납니다"
+      ],
+      "meetingPoint": "대형 디스플레이를 상시 노출하는 대신 숨기는 '샤이 테크(Shy Tech)'가 기계식 구동부와 결합할 때, 인테리어 트림의 파팅라인·소음·장기 내구 기준을 어떻게 설계하는지 참고할 사례입니다.",
+      "swatches": [
+        {
+          "name": "옵시디언 OLED 블랙",
+          "color": "#141619"
+        },
+        {
+          "name": "브러시드 티타늄 트림",
+          "color": "#8E9399"
+        },
+        {
+          "name": "딥 마호가니 우드",
+          "color": "#4E342A"
+        },
+        {
+          "name": "슬레이트 그레이 외장",
+          "color": "#5B626A"
+        }
+      ],
+      "tags": [
+        "제네시스",
+        "G90",
+        "슬라이더블OLED",
+        "샤이테크",
+        "출시연기",
+        "신차"
+      ],
+      "sourceUrl": "https://www.mk.co.kr/news/business/12239155"
+    },
+    {
+      "id": "brief-akzonobel-soulful-sage-1222",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/akzonobel-soulful-sage-2027.jpg",
+          "tag": "컬러",
+          "label": "AkzoNobel 2027 올해의 컬러 'Soulful Sage'"
+        }
+      ],
+      "name": "AkzoNobel, 2027 올해의 컬러 'Soulful Sage' 발표…그린 르네상스와 3가지 보완 팔레트",
+      "en": "AKZONOBEL COLOR OF THE YEAR 2027 · SOULFUL SAGE",
+      "category": "cmf",
+      "date": "2026.12.22",
+      "badge": "CMF · 2027 글로벌 컬러 트렌드",
+      "concept": "'가볍게 살기(Lebe leicht)' 테마 아래 불필요한 장식을 덜어내고 창의성과 여유를 담는 부드럽고 따뜻한 그레이-그린(세이지)",
+      "news": "네덜란드 도료 기업 AkzoNobel 자동차·특수코팅 부문이 글로벌 에스테틱 센터와 함께 2027 올해의 컬러로 'Soulful Sage(소울풀 세이지)'를 선정했습니다. 자동차뿐 아니라 가전·항공기 객실 인테리어까지 아우르는 크로스 인더스트리 팔레트로, 매트부터 하이글로스·메탈릭·스페셜 이펙트까지 표면 질감에 따라 깊이와 광학 다이내믹스를 자유롭게 확장할 수 있는 것이 특징입니다. 함께 공개한 3가지 보완 컬러 월드는 ▲GLOW(밝은 톤·부드러운 메탈릭+쿨 세이지) ▲REIN(균형 잡힌 뉴트럴) ▲LIFT(생기 있는 식물성 컬러·파스텔+에너지틱 마감)입니다.",
+      "cmfShort": "따뜻한 회녹색 'Soulful Sage'를 축으로 매트~고광택~메탈릭 질감 변주, GLOW·REIN·LIFT 3가지 서브 팔레트 제안",
+      "exterior": [
+        "<strong>그린 르네상스:</strong> 최근 자동차 외장에서 부활 중인 그린 계열의 확장판으로, 무광·반광·메탈릭 모두에서 부담 없이 적용 가능한 중채도 그레이-그린입니다"
+      ],
+      "interior": [
+        "<strong>크로스 인더스트리 확장:</strong> 자동차 실내뿐 아니라 소비자 가전·항공 캐빈까지 일관된 차분함과 개방감을 전달하는 뉴트럴 대체재로 포지셔닝됩니다"
+      ],
+      "surface": [
+        "동일한 Soulful Sage 색소라도 클리어 코트 광택(매트 vs 하이글로스)과 미세 메탈릭 입자 함량에 따라 완전히 다른 질감과 볼륨을 구현할 수 있습니다",
+        "패브릭·가죽·우드와 조합 시 GLOW/REIN 팔레트를 섞으면 단조로움을 피하면서 자연 친화적 무드를 유지합니다"
+      ],
+      "meetingPoint": "무채색(화이트·블랙·그레이) 피로감을 대체할 차세대 양산 볼륨 컬러로 '저채도 웜 세이지 그린'의 시장 수용성과 매트/메탈릭 변주 범위를 점검하기 좋은 기준점입니다.",
+      "swatches": [
+        {
+          "name": "Soulful Sage (메인)",
+          "color": "#8E9887"
+        },
+        {
+          "name": "GLOW Warm Metallic",
+          "color": "#C9BBA6"
+        },
+        {
+          "name": "REIN Soft Neutral",
+          "color": "#D8D6CF"
+        },
+        {
+          "name": "LIFT Botanical Pastel",
+          "color": "#9CC0B0"
+        }
+      ],
+      "tags": [
+        "AkzoNobel",
+        "SoulfulSage",
+        "2027컬러",
+        "CMF",
+        "그린",
+        "도료"
+      ],
+      "sourceUrl": "https://www.autohaus.de/nachrichten/schadenbusiness/akzonobel-soulful-sage-zur-farbe-des-jahres-2027-gewaehlt-3966979"
+    },
+    {
+      "id": "brief-cnt-factory-cmf-1222",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/cnt-factory-cmf-2026.jpg",
+          "tag": "소재",
+          "label": "CnT Factory 2026 컬러·트림 혁신 트렌드"
+        }
+      ],
+      "name": "CnT Factory 컬러&트림 트렌드: BMW iX3 E Ink Prism™ 보닛·Paper Look HDPE·우주용 섬유",
+      "en": "CNT FACTORY · TOP COLOUR & TRIM TRENDS 2026",
+      "category": "cmf",
+      "date": "2026.12.22",
+      "badge": "CMF · 소재/표면장식 트렌드",
+      "concept": "전력 소모를 최소화한 동적 외장 표면(E Ink Prism™), 전통 종이의 불규칙한 질감을 내구 폴리머로 복원한 트림(Paper Look HDPE), 극한 환경용 3D 니트",
+      "news": "Car Design News가 CnT Factory의 연말 혁신 소재 라운드업을 공개했습니다. 자동차 영역에서는 BMW iX3 Flow Edition에 MIT 미디어랩 기반 E Ink Prism™ 기술이 양산형 외장에 적용돼, 상태 전환 시에만 저전력을 쓰며 보닛 표면의 8가지 애니메이션 패턴을 바꿀 수 있습니다. 또한 장식 트림 분야에서는 매끈한 플라스틱과 대비되는 따뜻한 불규칙 질감을 구현한 'Paper Look HDPE'(내수·내마모성 폴리머)와 폐기 종이 압축 복합재가 주목받았고, 프라다×액시옴 스페이스의 3D 모델링 기반 달 탐사용 냉각 니트 섬유, 불가리 5,000개 마이크로 비드 수공예 마감, 뱅크시아 씨앗 껍질 구조재가 함께 소개됐습니다.",
+      "cmfShort": "능동형 전자잉크 외장(E Ink Prism™) · 종이 질감 내구 폴리머(Paper Look HDPE) · 고기능성 3D 니트 및 자연물 유래 패턴",
+      "exterior": [
+        "<strong>BMW iX3 Flow Edition:</strong> 수백만 개 대전 마이크로캡슐 기반 E Ink Prism™을 보닛에 적용해 8가지 패턴을 전환하며, 전환 순간에만 전력을 소비합니다"
+      ],
+      "interior": [
+        "<strong>Paper Look HDPE:</strong> 종이 특유의 섬유질과 불규칙한 촉감을 물·마모에 강한 HDPE 폴리머에 재현해 인조 플라스틱의 균일함에서 벗어납니다",
+        "<strong>엔지니어드 3D 니트:</strong> 우주복 내피에 쓰인 3D 모델링 니트 구조처럼 유연성·통기성·기능성 튜브 통합이 자동차 시트·도어트림으로도 확장 가능합니다"
+      ],
+      "surface": [
+        "매끈하고 완벽한 사출면 대신 섬유 노출, 미세한 불규칙성, 압축 적층 패턴이 주는 '감성적 진정성'이 프리미엄 트림의 새 기준이 되고 있습니다",
+        "외장 동적 표면(E Ink)은 자외선·스톤칩 내구성과 부분 수리성, 색상 균일도 확보가 양산 확대의 관건입니다"
+      ],
+      "meetingPoint": "하드웨어 금형 변경 없이 표면 아이덴티티를 바꾸는 E Ink 외장과, 종이·씨앗 껍질 같은 비정형 자연 질감을 양산 폴리머(HDPE 등)로 번역하는 공법 아이디어를 동시에 얻을 수 있습니다.",
+      "swatches": [
+        {
+          "name": "E Ink Prism 모노크롬",
+          "color": "#2E3338"
+        },
+        {
+          "name": "Paper Look 내추럴",
+          "color": "#E4DCCE"
+        },
+        {
+          "name": "Lunar Thermal 화이트",
+          "color": "#F1F3F2"
+        },
+        {
+          "name": "Banksia 어스 브라운",
+          "color": "#8A6247"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "EInkPrism",
+        "BMW",
+        "PaperLookHDPE",
+        "3D니트",
+        "표면장식"
+      ],
+      "sourceUrl": "https://www.cardesignnews.com/cmf/top-colour-and-trim-trends-by-cnt-factory/2786005"
+    },
+    {
       "id": "brief-gac-aion-i60-hk-1221",
       "brandId": "brief-2026-12",
       "photos": [
