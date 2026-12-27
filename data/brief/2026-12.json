@@ -22,6 +22,190 @@
   },
   "models": [
     {
+      "id": "brief-benz-gle-gls-fl-1228",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/benz-gle-gls-1228-1.jpg",
+          "tag": "외관",
+          "label": "더 뉴 메르세데스-벤츠 GLS · GLE 쿠페 · GLE 부분변경 라인업"
+        },
+        {
+          "src": "images/brief/2026-12/benz-gle-gls-1228-2.jpg",
+          "tag": "실내",
+          "label": "MB.OS 기반 12.3인치 3연결 MBUX 슈퍼스크린 실내"
+        },
+        {
+          "src": "images/brief/2026-12/benz-gle-gls-1228-3.jpg",
+          "tag": "2열",
+          "label": "더 뉴 GLS 2열 공간과 뒷좌석 엔터테인먼트 시스템"
+        }
+      ],
+      "name": "메르세데스-벤츠 더 뉴 GLE·GLE 쿠페·GLS 부분변경 6종 국내 출시",
+      "en": "MERCEDES-BENZ GLE / GLE COUPE / GLS FACELIFT (KR)",
+      "category": "launch",
+      "date": "2026.12.28",
+      "badge": "신차 · 국내 출시 (1억3,670만~1억6,120만 원)",
+      "concept": "MB.OS 운영체제와 12.3인치 3연결 MBUX 슈퍼스크린, 생성형 AI 비서·티맵 오토·라이브TV+를 탑재한 벤츠 대형 SUV 부분변경",
+      "news": "메르세데스-벤츠 코리아가 381마력 6기통 가솔린 엔진 기반 GLE·GLE 쿠페·GLS 부분변경 총 6종을 국내 선보였습니다. 대시보드를 하나의 유리 패널로 잇는 12.3인치 3개 디스플레이 'MBUX 슈퍼스크린'과 새 차량 OS 'MB.OS'가 핵심이며, 4세대 MBUX AI 비서는 챗GPT·마이크로소프트 빙·구글 맵스를 연동합니다. 국내 특화 사양으로 티맵 오토, LG유플러스 공동 개발 '라이브TV+'(28개 채널), 지니뮤직·밀리의서재를 품었고 가격은 1억3,670만 원(GLE 450 AMG 라인)~1억6,120만 원(GLS 7인승 AMG 라인)입니다.",
+      "cmfShort": "조명형 라디에이터 그릴 · 삼각별 디지털 라이트 · 단일 유리 패널 MBUX 슈퍼스크린 · 스티어링 롤러/토글 복원",
+      "exterior": [
+        "<strong>라이팅 시그니처:</strong> 라디에이터 그릴 조명과 삼각별을 본뜬 디지털 라이트 적용",
+        "<strong>휠·비율:</strong> GLE·쿠페 AMG 라인 21인치, GLS 기본 21인치/AMG 라인 22인치 휠"
+      ],
+      "interior": [
+        "<strong>MBUX 슈퍼스크린:</strong> 운전석·중앙·동승석 12.3인치 디스플레이 3개를 단일 유리 패널로 통합",
+        "<strong>물리 조작부:</strong> 스티어링 휠에 롤러와 토글 스위치를 적용해 주요 기능 조작성 강화",
+        "<strong>공조·정숙성:</strong> 신규 송풍구·실내 조명 디자인 및 방음재·단열재 보강"
+      ],
+      "surface": [
+        "대형 단일 글라스 패널과 메탈릭 롤러/토글, 에어매틱 기반 라운지형 2·3열 시트 질감의 대비로 디지털 플래그십 감성을 강조합니다"
+      ],
+      "meetingPoint": "대형 럭셔리 SUV 시장에서 글라스 일체형 칵핏과 물리 토글·롤러의 병존, 국내 미디어 플랫폼(티맵·라이브TV+) 통합 UX를 벤치마킹할 때 참고하기 좋습니다.",
+      "swatches": [
+        {
+          "name": "옵시디언 블랙",
+          "color": "#181B20"
+        },
+        {
+          "name": "소달라이트 블루",
+          "color": "#384E68"
+        },
+        {
+          "name": "마키아토 베이지",
+          "color": "#D4CEC3"
+        },
+        {
+          "name": "실버 크롬",
+          "color": "#B8BEC6"
+        }
+      ],
+      "tags": [
+        "벤츠",
+        "GLE",
+        "GLS",
+        "MBUX슈퍼스크린",
+        "MBOS",
+        "부분변경"
+      ],
+      "sourceUrl": "https://sports.donga.com/economy/article/all/20261227/135270029/1"
+    },
+    {
+      "id": "brief-hyundai-miga-doortrim-1228",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/hyundai-miga-doortrim-1228.jpg",
+          "tag": "소재",
+          "label": "현대차·미가·동남리얼라이즈 공동 개발 친환경 도어 트림 (IR52 장영실상)"
+        }
+      ],
+      "name": "현대차·미가·동남리얼라이즈, 바이오+폐플라스틱 도어 트림 IR52 장영실상",
+      "en": "HYUNDAI / MIGA / DONGNAM REALIZE · ECO DOOR TRIM (IR52)",
+      "category": "cmf",
+      "date": "2026.12.28",
+      "badge": "CMF · 국내 친환경 내장 신소재 (IR52 수상)",
+      "concept": "목재/대나무 등 바이오 소재와 폐차 재활용 플라스틱을 세계 최초로 결합해 친환경 비중 50%와 원가 30% 절감을 동시 달성한 도어 트림",
+      "news": "올해 마지막 IR52 장영실상이 미가·현대자동차·동남리얼라이즈가 공동 개발한 친환경 도어 트림에 수여됐습니다. 기존에는 발수성 때문에 플라스틱과 잘 섞이지 않던 목재 등 바이오 소재의 화학적 성질을 개질해, 폐차에서 회수·불순물 제거한 재활용 플라스틱과 결합하는 데 성공했습니다. 이를 통해 친환경 소재 비중을 50%까지 두 배 이상 끌어올리면서 차량 안전 강성 기준을 충족하고, 공정 단순화로 기존 바이오매스 제품 대비 원가도 약 30% 절감했습니다.",
+      "cmfShort": "바이오 개질 소재 + 폐차 재생 플라스틱 · 친환경 비중 50% · 기존 바이오매스 대비 원가 약 30% 절감",
+      "exterior": [
+        "<strong>적용 부위:</strong> 차체 도어 내측 철판을 덮는 핵심 실내 부품 '도어 트림' 양산형"
+      ],
+      "interior": [
+        "<strong>이종 소재 복합화:</strong> 발수성 바이오 소재 개질 + 폐차 회수 불순물 제거 재생 플라스틱 혼합",
+        "<strong>성능·안전:</strong> 탑승자 보호를 위한 고강성 기준 및 양산 품질 일관성 확보"
+      ],
+      "surface": [
+        "친환경 비중을 높이면서도 매트한 블랙·다크 그레이 계열의 깔끔한 성형 외관과 스피커 그릴·메탈릭 도어핸들 조립 정밀도를 그대로 유지한 것이 강점입니다"
+      ],
+      "meetingPoint": "원가 절감(30%)과 탄소 저감(친환경 비중 50%)을 동시에 요구받는 양산 CMF 프로젝트에서 바이오·재생 플라스틱 복합재 적용 근거로 바로 활용하기 좋습니다.",
+      "swatches": [
+        {
+          "name": "리사이클 차콜",
+          "color": "#2E3237"
+        },
+        {
+          "name": "내추럴 바이오 그레이",
+          "color": "#5A5D61"
+        },
+        {
+          "name": "소프트 아이보리 포인트",
+          "color": "#DFDDD5"
+        },
+        {
+          "name": "새틴 알루미늄",
+          "color": "#A7ACB2"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "친환경소재",
+        "도어트림",
+        "바이오소재",
+        "재생플라스틱",
+        "현대차"
+      ],
+      "sourceUrl": "https://www.mk.co.kr/en/it/12243680"
+    },
+    {
+      "id": "brief-audi-concept-c-cmf-1228",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/audi-concept-c-int-1228.jpg",
+          "tag": "콘셉트",
+          "label": "양산형을 예고하는 아우디 콘셉트 C 외관 스튜디오 컷"
+        }
+      ],
+      "name": "아우디 콘셉트 C 인테리어 CMF 철학…'감각적 일관성'과 '아우디 클릭'",
+      "en": "AUDI CONCEPT C · INTERIOR CMF & SENSORY CONSISTENCY",
+      "category": "cmf",
+      "date": "2026.12.28",
+      "badge": "CMF · 양산 예고 인테리어 감성 품질",
+      "concept": "촉각적 온도(차가운 금속=조작부)와 작동음('Audi Click'), 필요할 때만 드러나는 절제된 디스플레이로 아날로그 감각과 디지털을 균형 있게 엮은 아우디의 차세대 실내 설계",
+      "news": "독일 auto motor und sport는 양산형에 가까워진 아우디 콘셉트 C의 실내 CMF와 마시모 프라셸라(Massimo Frascella) 디자인 총괄의 인터뷰를 보도했습니다. 아우디는 차갑게 만져지는 소재를 조작·상호작용 요소에만 집중 배치하는 '감각적 일관성(sensorischer Konsistenz)'과 물리 스위치의 정교한 작동음 '아우디 클릭(Audi Click)'으로 품질을 체감하게 설계했습니다. 대형 화면을 상시 노출하는 대신 맥락에 맞게 필요할 때만 드러내 디지털 피로도를 낮춘 점이 특징입니다.",
+      "cmfShort": "감각적 일관성(차가운 촉감=조작부) · 물리 스위치 작동음 'Audi Click' · 맥락형 절제 디스플레이",
+      "exterior": [
+        "<strong>조형 언어:</strong> 절제된 볼륨과 메탈릭 표면 질감으로 이어지는 차세대 아우디 디자인 DNA"
+      ],
+      "interior": [
+        "<strong>촉각 클러스터링:</strong> 만졌을 때 차가운 소재(메탈 등)를 인터랙션 버튼·다이얼 영역으로 통일",
+        "<strong>청각 품질:</strong> 스티어링 휠·센터콘솔 물리 컨트롤의 정교한 클릭음 'Audi Click' 설계",
+        "<strong>히든 디스플레이:</strong> 상시 노출을 줄이고 필요한 순간에만 나타나는 맥락형 정보 표시"
+      ],
+      "surface": [
+        "요소를 줄일수록(환원적 설계) 남아 있는 금속·직물·표면 하나하나의 가공 정밀도와 촉각 온도가 브랜드 품질 인상을 좌우한다는 방향성입니다"
+      ],
+      "meetingPoint": "터치스크린 일변도에서 벗어나 '촉감(온도)+소리(클릭음)'로 물리 조작부의 프리미엄 가치를 재정의하는 유럽 프리미엄 CMF 전략 참고 자료입니다.",
+      "swatches": [
+        {
+          "name": "아노다이즈드 티타늄",
+          "color": "#8E8B84"
+        },
+        {
+          "name": "웜 메탈릭 실버",
+          "color": "#B5B2AA"
+        },
+        {
+          "name": "딥 옵시디언",
+          "color": "#1E1F21"
+        },
+        {
+          "name": "아틀라스 그레이",
+          "color": "#5C5B57"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "아우디",
+        "콘셉트C",
+        "햅틱",
+        "감성품질",
+        "인테리어"
+      ],
+      "sourceUrl": "https://www.auto-motor-und-sport.de/neuheiten/qualitaet-fuer-die-sinne-das-interieur-des-audi-concept-c/"
+    },
+    {
       "id": "brief-korea-2027-lineup-1227",
       "brandId": "brief-2026-12",
       "photos": [
