@@ -22,6 +22,162 @@
   },
   "models": [
     {
+      "id": "brief-hyundai-santafe-fl-1229",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/hyundai-santafe-fl-1229-1.jpg",
+          "tag": "외관",
+          "label": "더 뉴 싼타페 부분변경 — H-엣지 라이팅 및 신규 외장 컬러"
+        }
+      ],
+      "name": "현대자동차 더 뉴 싼타페 부분변경 공개·계약",
+      "en": "HYUNDAI THE NEW SANTA FE FACELIFT (KR)",
+      "category": "launch",
+      "date": "2026.12.29",
+      "badge": "신차 · 부분변경 (3,856만~5,289만 원)",
+      "concept": "수직·수평형 H-엣지 라이팅과 17인치 Pleos Connect, 외장 5색 추가(총 9종), 차세대 HEV 242PS를 적용한 5세대 부분변경",
+      "news": "현대자동차가 5세대 싼타페의 부분변경 모델 더 뉴 싼타페를 공개하고 계약을 시작했다. 외관은 H-엣지 라이팅과 신규 범퍼를 더해 프론트·리어 오버행을 각각 15mm, 35mm 늘렸으며 퀀텀 실버 펄·에코트로닉 그레이 매트 등 외장 5종을 추가해 총 9종으로 운영한다. 실내는 아트 오브 컴포트 콘셉트에 17인치 Pleos Connect(트림별 기본/선택)와 9.9인치 슬림 디스플레이를 조합했고, 세계 최초 테일게이트 장애물 감지 보조와 스테이 모드를 탑재했다.",
+      "cmfShort": "H-엣지 라이팅 · 퀀텀 실버 펄/에코트로닉 그레이 매트 추가(총 9색) · 블랙 잉크 트림 · 아트 오브 컴포트 실내",
+      "exterior": [
+        "<strong>신규 외장 컬러:</strong> 퀀텀 실버 펄, 에코트로닉 그레이 매트 등 5종 추가(총 9종)",
+        "<strong>라이팅·트림:</strong> 수직·수평형 H-엣지 라이팅, 캘리그래피 블랙 잉크(21인치 블랙 휠)"
+      ],
+      "interior": [
+        "<strong>디스플레이 레이아웃:</strong> 17인치 Pleos Connect + 9.9인치 슬림 디스플레이(익스클루시브 기본 12.9인치)",
+        "<strong>수납·공간:</strong> 아래로 열리는 동승석 멀티 트레이 및 1·2열 양방향 센터 콘솔"
+      ],
+      "surface": [
+        "<strong>매트 페인트 확대:</strong> 에코트로닉 그레이 매트 등 무광·펄 컬러 선택 폭 강화"
+      ],
+      "meetingPoint": "국내 볼륨 중형 SUV의 무광·펄 컬러 확장 및 블랙 잉크 외장 마감 트렌드 참고.",
+      "swatches": [
+        {
+          "name": "Quantum Silver Pearl",
+          "color": "#B8BDC2"
+        },
+        {
+          "name": "Ecotronic Gray Matte",
+          "color": "#5E6266"
+        },
+        {
+          "name": "Ink Black",
+          "color": "#1C1E21"
+        }
+      ],
+      "tags": [
+        "현대차",
+        "더 뉴 싼타페",
+        "부분변경",
+        "H-엣지 라이팅",
+        "매트 컬러",
+        "Pleos Connect"
+      ],
+      "sourceUrl": "https://m.seoul.co.kr/news/economy/2026/12/29/20261229022001?cp=seoul"
+    },
+    {
+      "id": "brief-exeed-x-concept-cmf-1229",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/exeed-x-concept-1229-1.jpg",
+          "tag": "외관",
+          "label": "EXEED X CONCEPT — 2026 국제 CMF 디자인 어워드 수상작"
+        },
+        {
+          "src": "images/brief/2026-12/exeed-x-concept-1229-2.jpg",
+          "tag": "어워드",
+          "label": "2026 국제 CMF 디자인 어워드(CMF Design Award) 트로피"
+        }
+      ],
+      "name": "EXEED X CONCEPT — 2026 국제 CMF 디자인 어워드 수상",
+      "en": "EXEED X CONCEPT · 2026 CMF DESIGN AWARD",
+      "category": "cmf",
+      "date": "2026.12.29",
+      "badge": "CMF · 국제 디자인 어워드 수상",
+      "concept": "기포 질감 반투명 유리(Liuli glass) 조명 확산, 1.2mm 대나무 수공 헤링본 직조 트림, 매트 전기도금 외장을 결합한 퓨처 럭셔리 콘셉트",
+      "news": "체리자동차 프리미엄 브랜드 EXEED의 X CONCEPT가 2026 국제 CMF 디자인 어워드를 수상했다. 실내는 기포 질감을 살린 반투명 유리(Liuli glass)를 투과율·광택 조정으로 다듬어 은은한 간접광을 확산시키고, 60cm 이상 대나무에서 분리한 1.2mm 스트립을 약 20단계 수공 공정으로 헤링본 직조해 테크 실내에 자연의 온기를 더했다. 외장은 우주항공 영감 메탈릭 효과와 매트 전기도금 공법을 결합해 절제된 진주광택의 깊이를 구현했다.",
+      "cmfShort": "Liuli 유리 기포 질감 · 1.2mm 대나무 수공 헤링본 직조 · 매트 전기도금 진주광택 외장",
+      "exterior": [
+        "<strong>표면 마감:</strong> 우주항공 영감 메탈릭 + 매트 전기도금(restrained matte sheen & pearlescent depth)"
+      ],
+      "interior": [
+        "<strong>조명 소재:</strong> 기포 텍스처 반투명 유리(Liuli glass) 간접광 확산으로 라운지 무드 구현",
+        "<strong>랩어라운드 트림:</strong> 1.2mm 대나무 스트립 20단계 수공 헤링본 직조(자동차 내장 규격 대응)"
+      ],
+      "surface": [
+        "<strong>공예·테크 융합:</strong> 전통 동양 유리·대나무 공예 질감을 현대 모빌리티 내장 패턴으로 재해석"
+      ],
+      "meetingPoint": "반투명 간접광 소재 + 천연 직조 패턴의 조합은 차세대 RDP·인테리어 패턴 개발의 좋은 레퍼런스.",
+      "swatches": [
+        {
+          "name": "Aero Matte Silver",
+          "color": "#AEB6C2"
+        },
+        {
+          "name": "Woven Bamboo",
+          "color": "#B89B6A"
+        },
+        {
+          "name": "Warm Liuli Amber",
+          "color": "#D9A86C"
+        }
+      ],
+      "tags": [
+        "EXEED",
+        "CMF 디자인 어워드",
+        "대나무 직조",
+        "Liuli 유리",
+        "매트 전기도금"
+      ],
+      "sourceUrl": "https://www.newsfilecorp.com/release/330383/EXEED-X-CONCEPT-Wins-the-2026-International-CMF-Design-Award-Reinforcing-EXEEDs-Vision-of-Future-Luxury"
+    },
+    {
+      "id": "brief-kolon-pu-leather-1229",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/kolon-pu-leather-1229-1.jpg",
+          "tag": "소재",
+          "label": "코오롱인더스트리 — 자동차용 PU 인조가죽 및 재생 부직포 사업 확장"
+        }
+      ],
+      "name": "코오롱인더 김천1공장 자동차용 PU 인조가죽 240억 증설",
+      "en": "KOLON INDUSTRIES · AUTOMOTIVE PU LEATHER EXPANSION",
+      "category": "cmf",
+      "date": "2026.12.29",
+      "badge": "CMF · 소재/공급망",
+      "concept": "BMW 5시리즈 베간자 등 비동물성 내장재 확대에 맞춰 유해물질 저감 PU 인조가죽 라인 증설 및 100% 재생 스펀본드 부직포 국산화",
+      "news": "글로벌 완성차 업계가 천연가죽 대체 소재와 재생 원료 채택을 넓히는 가운데 코오롱인더스트리가 경북 김천1공장에 약 240억 원을 투입해 자동차용 PU 인조가죽 생산라인을 증설했다. 벤젠·톨루엔 등 유해물질 저감 공정을 적용해 시트·도어트림·콘솔용 고급 비동물성 내장재 수요를 겨냥했다. 아울러 재생 원료 100% 고기능성 부직포 스펀본드의 균일 강도·내열성 기술을 국산화해 자동차 카펫·시트 보강재 공급을 확대하고 있다.",
+      "cmfShort": "비동물성 PU 인조가죽 증설 · 벤젠/톨루엔 저감 공정 · 100% 재생 스펀본드 부직포 국산화",
+      "exterior": [],
+      "interior": [
+        "<strong>적용 부위:</strong> 자동차 시트, 도어 트림 마감재, 센터 콘솔(천연가죽 대체 PU 소재)"
+      ],
+      "surface": [
+        "<strong>친환경·저VOC 공정:</strong> 벤젠·톨루엔 등 유해물질 저감 기술 적용 및 재생 원료 100% 부직포 국산화"
+      ],
+      "meetingPoint": "비동물성·저VOC PU 인조가죽과 100% 재생 부직포의 국내 양산 기반 확대는 내장재 사양·원가 검토에 참고할 만한 동향.",
+      "swatches": [
+        {
+          "name": "Eco PU Saddle",
+          "color": "#8C6D53"
+        },
+        {
+          "name": "Recycled Spunbond Gray",
+          "color": "#7D8287"
+        }
+      ],
+      "tags": [
+        "코오롱인더스트리",
+        "PU 인조가죽",
+        "베간자",
+        "재생 부직포",
+        "저VOC"
+      ],
+      "sourceUrl": "https://www.segye.com/newsView/20261228504067"
+    },
+    {
       "id": "brief-benz-gle-gls-fl-1228",
       "brandId": "brief-2026-12",
       "photos": [
