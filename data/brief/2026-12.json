@@ -22,6 +22,163 @@
   },
   "models": [
     {
+      "id": "brief-bmw-x5-gen5-1230",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/bmw-x5-gen5.jpg",
+          "tag": "외관",
+          "label": "더 뉴 BMW X5 5세대 완전변경 — 노이어 클라쎄 모놀리틱 디자인"
+        }
+      ],
+      "name": "더 뉴 BMW X5 5세대 완전변경 국내 공식 출시",
+      "en": "THE NEW BMW X5 5TH GEN (KR)",
+      "category": "launch",
+      "date": "2026.12.30",
+      "badge": "신차 · 완전변경 (노이어 클라쎄)",
+      "concept": "8년 만의 풀체인지, 노이어 클라쎄 모놀리틱 디자인 언어와 양산 최초 B·C필러 통합 블랙 하이글로스 윙렛 도어 핸들 적용",
+      "news": "BMW코리아가 5세대 완전변경 모델 '더 뉴 BMW X5'를 국내에 공식 출시했다. 차체를 이전 대비 길이 85mm·폭 30mm·휠베이스 60mm 늘리고 높이는 15mm 낮춰 스포티한 비례를 구현했다. BMW 최초의 더블 X 라이트와 양산 최초 B·C필러 블랙 하이글로스 통합형 '윙렛 도어 핸들'(정전식 터치 + 비상 시 기계식 개방)을 적용했으며, 48V MHEV 조합(복합 10.3km/L)으로 가솔린 40 xDrive와 디젤 40d xDrive 2종이 먼저 출시됐다.",
+      "cmfShort": "모놀리틱 차체 · 블랙 하이글로스 통합 윙렛 도어 핸들 · 다크 실버→유기적 입체 발광 앰비언트 라이트",
+      "exterior": [
+        "<strong>노이어 클라쎄 모놀리틱 면 처리:</strong> 넓은 차체 면을 매끈하게 다듬어 불필요한 장식을 덜어낸 조각적 외관",
+        "<strong>윙렛 도어 핸들 & 라이팅:</strong> B·C필러 블랙 하이글로스 마감 통합 도어 핸들, 패턴 전환 가능 더블 X 라이트"
+      ],
+      "interior": [
+        "<strong>히든 앰비언트 트림:</strong> 도어~대시보드 수평형 앰비언트 라이트가 낮에는 다크 실버 장식, 밤에는 유기적 입체 발광으로 전환",
+        "<strong>기본 편의 사양:</strong> 앞좌석 통풍·마사지 멀티펑션 시트, 파노라믹 글라스 선루프 기본 탑재"
+      ],
+      "surface": [
+        "<strong>블랙 하이글로스 필러 일체화:</strong> 도어 표면의 단절을 없앤 히든 정전식 윙렛 도어 핸들 마감"
+      ],
+      "meetingPoint": "주간 다크 실버 ↔ 야간 입체 발광 전환형 앰비언트 트림과 필러 일체형 블랙 하이글로스 도어 핸들 마감 사례 참고.",
+      "swatches": [
+        {
+          "name": "Monolithic Metallic Silver",
+          "color": "#9FA6AD"
+        },
+        {
+          "name": "Black High Gloss Pillar",
+          "color": "#141619"
+        },
+        {
+          "name": "Dark Silver Trim",
+          "color": "#5C6168"
+        }
+      ],
+      "tags": [
+        "BMW",
+        "X5",
+        "5세대",
+        "노이어 클라쎄",
+        "윙렛 도어 핸들",
+        "앰비언트 라이트"
+      ],
+      "sourceUrl": "https://www.mk.co.kr/news/business/12245123"
+    },
+    {
+      "id": "brief-mb-electric-glb-1230",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/mb-electric-glb.jpg",
+          "tag": "외관",
+          "label": "메르세데스-벤츠 디 올-뉴 일렉트릭 GLB 250+"
+        }
+      ],
+      "name": "벤츠 디 올-뉴 일렉트릭 GLB 250+ 국내 출격",
+      "en": "MERCEDES-BENZ ELECTRIC GLB 250+ (KR)",
+      "category": "ev",
+      "date": "2026.12.30",
+      "badge": "전기차 · 신차 (6,990만 원)",
+      "concept": "차세대 모듈형 아키텍처 MMA 기반 두 번째 모델, 85kWh·435km·800V 320kW 급속충전과 MB.OS + ChatGPT 탑재",
+      "news": "메르세데스-벤츠 코리아가 CLA·GLC에 이어 차세대 전기차 3종 라인업으로 '디 올-뉴 일렉트릭 GLB 250+'(6,990만 원)를 선보였다. 85kWh 배터리로 국내 인증 435km 주행이 가능하고, 800V 아키텍처 기반 최대 320kW 급속충전(10분 충전으로 최대 260km WLTP)을 지원한다. 휠베이스를 60mm 늘려 2열 레그룸과 127L 프렁크·최대 1,715L 적재 공간을 확보했으며, MB.OS와 4세대 MBUX 슈퍼스크린·티맵 오토를 탑재했다.",
+      "cmfShort": "MMA 전용 비율 · 10.25인치+14인치×2 MBUX 슈퍼스크린 · 패밀리 EV 공간 확장",
+      "exterior": [
+        "<strong>MMA 아키텍처 비례:</strong> 기존 GLB 대비 휠베이스 60mm 확대, 127L 프렁크 및 패밀리 SUV 실루엣"
+      ],
+      "interior": [
+        "<strong>MBUX 슈퍼스크린:</strong> 10.25인치 운전자 + 14인치 중앙·동승석 통합 디스플레이 및 4세대 MBUX",
+        "<strong>국내 특화 디지털:</strong> 티맵 오토, 라이브TV+(28채널), 지니뮤직·밀리의서재 연동"
+      ],
+      "surface": [
+        "<strong>대형 글라스 콕핏:</strong> 단일 유리 패널 지향 수평형 슈퍼스크린 표면 처리"
+      ],
+      "meetingPoint": "수입 엔트리 럭셔리 패밀리 EV(6,990만 원대)의 800V 전환 및 대형 통합 디스플레이 HMI 패키징 벤치마크.",
+      "swatches": [
+        {
+          "name": "EV Alpine White",
+          "color": "#ECEFF1"
+        },
+        {
+          "name": "Obsidian Trim",
+          "color": "#1E2226"
+        },
+        {
+          "name": "MBUX Cyan Glow",
+          "color": "#3AA6E8"
+        }
+      ],
+      "tags": [
+        "벤츠",
+        "GLB 250+",
+        "전기차",
+        "MMA",
+        "800V",
+        "MB.OS"
+      ],
+      "sourceUrl": "https://www.donga.com/news/article/all/20261229/135284148/2"
+    },
+    {
+      "id": "brief-vw-sensara-suede-1230",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/vw-sensara-suede.jpg",
+          "tag": "소재",
+          "label": "폭스바겐 볼프스부르크 본사 Sensara 전략 협약"
+        }
+      ],
+      "name": "폭스바겐, PFAS 프리 스웨이드 Sensara 전략 협업",
+      "en": "VOLKSWAGEN × SENSARA MICROFIBRE SUEDE",
+      "category": "cmf",
+      "date": "2026.12.30",
+      "badge": "CMF · 소재 · PFAS 프리",
+      "concept": "EU 폐차 규정(ELV) 대응, 중국 Meisheng·포르투갈 Carlom 합작 브랜드 Sensara의 PFAS 프리 마이크로파이버 스웨이드 4종 라인업",
+      "news": "중국 Meisheng과 포르투갈 Carlom이 합작 설립한 자동차용 마이크로파이버 스웨이드 브랜드 Sensara가 첫 공개 주간에 폭스바겐 볼프스부르크 본사와 전략 협약을 체결했다. EU ELV(폐차) 규정(2032년 재활용 플라스틱 최소 15%, 2036년 25% 의무화)에 대비해 전 제품군을 PFAS 프리(과불화화합물 무함유)로 개발한 것이 특징이다. 포르투갈·중국 수직계열화 생산·물류 체계를 기반으로 유럽 완성차 내장재 적용을 확대한다.",
+      "cmfShort": "PFAS 프리 마이크로파이버 스웨이드 · 4종 기술/원가 등급 · 유럽·아시아 수직계열화",
+      "exterior": [],
+      "interior": [
+        "<strong>4개 제품군 구성:</strong> 차량 내장 부위별 요구 물성·원가에 맞춘 고밀도·고내구 벨벳 텍스처 스웨이드 4종"
+      ],
+      "surface": [
+        "<strong>PFAS 프리 친화 마감:</strong> 과불화화합물 무함유 코팅·가공으로 강화되는 유럽 환경 규제(ELV) 선제 대응"
+      ],
+      "meetingPoint": "글로벌 OEM의 EU ELV 재활용 플라스틱 의무화 및 PFAS 프리 내장 스웨이드 공급망 다변화 동향 참고.",
+      "swatches": [
+        {
+          "name": "Velvet Suede Taupe",
+          "color": "#8E8479"
+        },
+        {
+          "name": "Charcoal Microfibre",
+          "color": "#3A3D40"
+        },
+        {
+          "name": "Pure Eco Stone",
+          "color": "#CFCBC4"
+        }
+      ],
+      "tags": [
+        "폭스바겐",
+        "Sensara",
+        "스웨이드",
+        "PFAS 프리",
+        "ELV 규제",
+        "지속가능 소재"
+      ],
+      "sourceUrl": "https://innovationintextiles.com/volkswagen-to-explore-new-applications-for-sensara/"
+    },
+    {
       "id": "brief-hyundai-santafe-fl-1229",
       "brandId": "brief-2026-12",
       "photos": [
