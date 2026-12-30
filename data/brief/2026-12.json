@@ -22,6 +22,214 @@
   },
   "models": [
     {
+      "id": "brief-porsche-718-boxster-ev-1231",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/porsche-718-boxster-ev.jpg",
+          "tag": "외관",
+          "label": "순수 전기 포르쉐 718 박스터 티저 — 2027년 2월 23일 공개 확정"
+        }
+      ],
+      "name": "순수 전기 포르쉐 718 박스터, 2027년 2월 23일 공개 확정",
+      "en": "PORSCHE ALL-ELECTRIC 718 BOXSTER",
+      "category": "ev",
+      "date": "2026.12.31",
+      "badge": "EV · 공개 확정 (718 GTS)",
+      "concept": "특수 E-코어 중앙 배터리로 미드십 40:60 무게 배분 구현, 전 모델 후륜구동·후륜조향과 E-Shift 감성 탑재",
+      "news": "포르쉐가 2027년 2월 23일 순수 전기 718 박스터와 첫 파생 트림 '718 GTS'의 공식 공개를 확정했다. 배터리 팩을 뒷바퀴 뒤쪽에 배치하는 E-코어 중앙 레이아웃으로 낮은 시트 포지션과 40:60 무게 배분을 확보했고, 911 카레라 GTS에서 차용한 브레이크·스티어링·LSD를 탑재한다. 최상위 모델은 0→100km/h 3초 이내에 도달하며, 타이칸의 E-Shift 시뮬레이션 변속기와 자연흡기 6기통 합성 사운드로 내연기관 감성을 살렸다.",
+      "cmfShort": "선명한 블루 티저 · 중앙 전동 충전 플랩 · 얇은 LED 라이트바 · 일루미네이티드 배지",
+      "exterior": [
+        "<strong>라이팅 & 배지:</strong> 타이칸과 닮은 슬림 LED 테일라이트와 은은하게 발광하는 대형 포르쉐 배지",
+        "<strong>패키징 디테일:</strong> 후면 정중앙에 숨긴 전동식 충전 플랩과 선명한 블루 외장 컬러"
+      ],
+      "interior": [
+        "<strong>낮은 스포츠 포지션:</strong> 바닥이 아닌 중앙·후방 E-코어 배치로 전통 미드십 스포츠카 착좌감 유지",
+        "<strong>감성 인터페이스:</strong> E-Shift 시뮬레이션 변속기와 981세대 GTS 6기통 사운드 연출"
+      ],
+      "surface": [
+        "선명한 블루 메탈릭 외장과 후면 블랙 라이트바·발광 레터링 대비"
+      ],
+      "meetingPoint": "E-코어 중앙 배터리 덕분에 낮아진 시트 포지션과 후면 중앙 충전 플랩 처리, 일루미네이티드 포르쉐 배지 마감 주목",
+      "swatches": [
+        {
+          "name": "Electric Blue",
+          "color": "#1E5AA8"
+        },
+        {
+          "name": "Lightbar Black",
+          "color": "#14161A"
+        },
+        {
+          "name": "GTS Silver",
+          "color": "#B8BEC6"
+        }
+      ],
+      "tags": [
+        "EV",
+        "포르쉐",
+        "718박스터",
+        "후륜구동",
+        "E-Shift"
+      ],
+      "sourceUrl": "https://hypebeast.kr/2026/12/porsche-all-electric-718-boxster-unveil-date-set"
+    },
+    {
+      "id": "brief-genesis-gv90-neolun-1231",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/genesis-gv90-neolun.jpg",
+          "tag": "외관",
+          "label": "제네시스 첫 초대형 플래그십 전기 SUV GV90(네오룬 포함)"
+        }
+      ],
+      "name": "제네시스 ‘GV90’ 누적 313대 생산, 첫 고객 인도 초읽기",
+      "en": "GENESIS GV90 / NEOLUN DELIVERY",
+      "category": "ev",
+      "date": "2026.12.31",
+      "badge": "플래그십 EV · 첫 인도",
+      "concept": "일반 스윙 도어(1억3,950만~)와 코치 도어 ‘네오룬’(1억8,990만~), 온돌 방식 복사열 난방 우드 플로어 적용",
+      "news": "제네시스의 첫 초대형 플래그십 전기 SUV GV90(네오룬 포함)이 울산 EV 신공장에서 누적 313대 생산되며 첫 고객 인도에 들어간다. 11월 10일 출시 후 누적 계약 약 1,500대 중 절반가량이 코치 도어 상위 모델 '네오룬'에 몰렸다. 삼성SDI 123.5kWh 배터리와 eMP 플랫폼으로 합산 490kW 출력·최대 500km(네오룬 460km)를 구현했다.",
+      "cmfShort": "코치 도어 · 온돌 복사열 우드 플로어 · 버튼리스 전원 · 180도 회전 앞좌석",
+      "exterior": [
+        "<strong>도어 아키텍처:</strong> 일반 스윙 도어와 B필러 없는 코치 도어(네오룬) 이원화 구성",
+        "<strong>플래그십 비례:</strong> 22인치(일반)·24인치(네오룬) 대구경 휠 적용"
+      ],
+      "interior": [
+        "<strong>온돌 우드 플로어:</strong> 4인승 최상위 모델에 한국 전통 온돌 방식의 복사열 난방 우드 플로어 탑재",
+        "<strong>공간 경험:</strong> 180도 회전 앞좌석 시트, 버튼리스 전원 체계, 비전 루프 연동 루프 에어백"
+      ],
+      "surface": [
+        "천연 우드 플로어 질감과 복사열 난방 일체형 인테리어 표면 설계"
+      ],
+      "meetingPoint": "국산 2억 원대 럭셔리 EV의 핵심 CMF 차별화 요소인 온돌 복사열 우드 플로어와 버튼리스 전원 인터페이스 주목",
+      "swatches": [
+        {
+          "name": "Neolun Wood",
+          "color": "#8C6B4F"
+        },
+        {
+          "name": "Deep Slate",
+          "color": "#262B33"
+        },
+        {
+          "name": "Warm Alabaster",
+          "color": "#DDD5C8"
+        }
+      ],
+      "tags": [
+        "EV",
+        "제네시스",
+        "GV90",
+        "네오룬",
+        "우드플로어"
+      ],
+      "sourceUrl": "https://www.fnnews.com/news/202612290503007125"
+    },
+    {
+      "id": "brief-polestar-seatexco-1231",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/seatexco-polestar-coating.jpg",
+          "tag": "소재",
+          "label": "SeaTexCo — 해조류 기반 바이오·PFAS 프리 자동차 내장 직물 코팅"
+        }
+      ],
+      "name": "폴스타·보로스대, 해조류 유래 PFAS 프리 내장 직물 코팅 ‘SeaTexCo’ 추진",
+      "en": "POLESTAR · SEATEXCO BIO COATING",
+      "category": "cmf",
+      "date": "2026.12.31",
+      "badge": "CMF · 바이오/PFAS 프리",
+      "concept": "해조류 천연 바이오폴리머·미네랄의 난연성을 활용한 자동차 내장재용 바이오·PFAS 프리 발수·난연 코팅 공동 개발",
+      "news": "폴스타(Polestar), 듀얼 보르스테나, 스웨덴 보로스대, 마나티 바이오머티리얼스가 2028년 6월까지 'SeaTexCo' 프로젝트를 공동 추진한다. 기존 불소계(PFAS) 및 합성 난연제를 대체하기 위해 해조류 유래 천연 난연 성분과 바이오 발수 코팅을 결합한다. 기존 직물 제조 공정 호환성, 내구성, 외관·촉감 유지 여부를 검증해 자동차 내장재 상용화 기반을 마련할 계획이다.",
+      "cmfShort": "해조류 바이오폴리머 · PFAS 프리 발수·난연 다기능 코팅 · 외관/촉감 유지 검증",
+      "exterior": [
+        "<strong>내장 직물 특화:</strong> 자동차 시트·도어트림용 직물 표면처리를 1차 타깃으로 설정"
+      ],
+      "interior": [
+        "<strong>다기능 단일 코팅:</strong> 발수성·난연성·기계적 내구성을 동시에 만족하면서 직물 고유의 촉감·외관 유지"
+      ],
+      "surface": [
+        "불소계(PFAS) 배제 및 해조류·산업 부산물 원료 기반 공정 호환 표면처리"
+      ],
+      "meetingPoint": "EU PFAS 규제 강화에 맞서 직물 촉감 손실 없이 난연·발수를 동시에 달성하는 바이오 코팅 대안으로 벤치마킹 가치 높음",
+      "swatches": [
+        {
+          "name": "Seaweed Moss",
+          "color": "#4E6B53"
+        },
+        {
+          "name": "Woven Ash",
+          "color": "#8E9391"
+        },
+        {
+          "name": "Natural Linen",
+          "color": "#CFC8BA"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "PFAS프리",
+        "폴스타",
+        "바이오코팅",
+        "내장직물"
+      ],
+      "sourceUrl": "https://www.hb.se/en/research/research-portal/projects/seatexco/"
+    },
+    {
+      "id": "brief-jinkwang-green-skin-coat-1231",
+      "brandId": "brief-2026-12",
+      "photos": [
+        {
+          "src": "images/brief/2026-12/jinkwang-green-skin-coat.jpg",
+          "tag": "소재",
+          "label": "진광 — 자동차 내장재용 바이오 그린 스킨 코트(Skin Coat) 수지"
+        }
+      ],
+      "name": "진광, 자동차 내장재용 고내구성 바이오 ‘그린 스킨 코트’ 수지 개발",
+      "en": "JINKWANG BIO GREEN SKIN COAT",
+      "category": "cmf",
+      "date": "2026.12.31",
+      "badge": "CMF · 표면처리/코팅",
+      "concept": "바이오 PU 주쇄에 반응성 실록산·아크릴을 화학 도입해 황변·내마모 저하를 극복한 자동차 시트·내장재용 코팅 수지",
+      "news": "국내 표면처리제 전문기업 진광이 '2026 에너지·친환경 기술대상'에 선정된 자동차 내장재용 바이오 '그린 스킨 코트(Skin Coat)' 수지를 개발 중이다. 기존 바이오 수지가 자외선·고온에 노출 시 황변과 내마모·내굴곡 저하를 겪는 문제를 바이오 PU 주쇄 + 반응성 실록산·아크릴 하이브리드 분자 개질로 개선했다. 바이오 소재 함량 30% 이상, 내광성·내마모성 3급 이상 확보가 목표다.",
+      "cmfShort": "바이오 함량 30%+ · 실록산/아크릴 하이브리드 · 내광성·내마모성 3급+",
+      "exterior": [
+        "<strong>내장 시트·표면처리 적용:</strong> 기존 국내외 자동차 시트 소재 공급망을 통한 상용화 추진"
+      ],
+      "interior": [
+        "<strong>내황변 표면 보호:</strong> 자외선에 의한 광산화를 억제하고 원단 접착력과 표면 내구성을 동시에 강화"
+      ],
+      "surface": [
+        "수성화 기술에서 바이오매스 원료 대체로 확장한 하이브리드 스킨 코트 수지"
+      ],
+      "meetingPoint": "국내 협력사 차원의 바이오 스킨 코트(황변·내마모 3급+) 개발 사례로 밝은 톤 내장재 표면처리 검토 시 참고",
+      "swatches": [
+        {
+          "name": "Eco Cream",
+          "color": "#E3DCCF"
+        },
+        {
+          "name": "Bio PU Taupe",
+          "color": "#9B8F83"
+        },
+        {
+          "name": "Siloxane Mist",
+          "color": "#C6CFD1"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "스킨코트",
+        "바이오수지",
+        "내광성",
+        "진광"
+      ],
+      "sourceUrl": "https://www.joongang.co.kr/article/25492112"
+    },
+    {
       "id": "brief-bmw-x5-gen5-1230",
       "brandId": "brief-2026-12",
       "photos": [
