@@ -1,0 +1,167 @@
+{
+  "id": "brief-2027-01",
+  "name": "아침 브리핑 (1월)",
+  "models": [
+    {
+      "id": "brief-genesis-g90-facelift-0101",
+      "brandId": "brief-2027-01",
+      "photos": [
+        {
+          "src": "images/brief/2027-01/genesis-g90-facelift.jpg",
+          "tag": "외관",
+          "label": "제네시스 더 뉴 G90 페이스리프트 — 2027년 1월 국내 출시 전망"
+        }
+      ],
+      "name": "제네시스 더 뉴 G90 페이스리프트, 2027년 1월 출시 전망",
+      "en": "GENESIS THE NEW G90 FACELIFT",
+      "category": "ice",
+      "date": "2027.01.01",
+      "badge": "ICE · 부분변경 (1월 출시 전망)",
+      "concept": "대형 크레스트 그릴을 없앤 윙 페이스 MLA 디자인과 대시보드 수납형 18인치급 OLED 디스플레이 탑재",
+      "news": "제네시스가 2026년 12월 10일 공개한 약 5년 만의 부분변경 모델 '더 뉴 G90'이 전장·소프트웨어 호환성 검증으로 2027년 1월 국내 출시가 전망된다. 일반 세단 전장이 70mm 늘고(롱휠베이스 +190mm), 대시보드 안으로 수납되는 약 18인치급 OLED 슬라이더블 디스플레이와 리얼 글라스·알루미늄 버튼을 새로 적용했다. 현행 기본가 9,748만 원에서 1억 원 돌파 여부가 주목되며, 3.5 가솔린 터보·48V 일렉트릭 슈퍼차저 기반 구성이 이어질 전망이다.",
+      "cmfShort": "리얼 글라스 · 알루미늄 버튼 · 3-서클 클러스터 · 앰비언트 글로우",
+      "exterior": [
+        "<strong>전면부:</strong> 기존 대형 크레스트 그릴을 없애고 윙 페이스 MLA 헤드램프와 신규 범퍼로 정제된 인상 구현",
+        "<strong>비례 & 디테일:</strong> 일반 세단 전장 70mm 연장, 하단 크롬 가니시 추가 및 신규 22인치 휠 공개"
+      ],
+      "interior": [
+        "<strong>수납형 디스플레이:</strong> 고정형 12.3인치에서 대시보드 내 수납·전개 가능한 18인치급 OLED로 변경 보도",
+        "<strong>물리 조작부:</strong> 리얼 글라스와 절삭 알루미늄 소재 버튼을 적용해 촉각적 플래그십 감성 강화"
+      ],
+      "surface": [
+        "리얼 글라스 패널과 알루미늄 메탈 버튼, 앰비언트 글로우 간접광 조합으로 절제된 고급감 연출"
+      ],
+      "meetingPoint": "그릴리스 전면부 마감과 수납형 OLED 구동부 유격, 리얼 글라스·알루미늄 물리 버튼의 반사·촉감 완성도 확인 포인트",
+      "swatches": [
+        {
+          "name": "Real Glass",
+          "color": "#D7DCE2"
+        },
+        {
+          "name": "Machined Aluminum",
+          "color": "#A7AEB6"
+        },
+        {
+          "name": "Obsidian Black",
+          "color": "#1B1E23"
+        }
+      ],
+      "tags": [
+        "제네시스",
+        "G90",
+        "페이스리프트",
+        "리얼글라스",
+        "수납형OLED"
+      ],
+      "sourceUrl": "https://opes.co.kr/genesis-g90-facelift-release-date-2027-01/"
+    },
+    {
+      "id": "brief-exeed-x-concept-cmf-0101",
+      "brandId": "brief-2027-01",
+      "photos": [
+        {
+          "src": "images/brief/2027-01/exeed-x-concept-01.jpg",
+          "tag": "외관",
+          "label": "EXEED X CONCEPT — 2026 국제 CMF 디자인 어워드 수상작"
+        },
+        {
+          "src": "images/brief/2027-01/exeed-x-concept-02.jpg",
+          "tag": "실내",
+          "label": "유리(Liuli) 글라스 버블 텍스처 & 수공 대나무 헤링본 직조 트림"
+        }
+      ],
+      "name": "EXEED X CONCEPT, 2026 국제 CMF 디자인 어워드 수상",
+      "en": "EXEED X CONCEPT · 2026 CMF AWARD",
+      "category": "cmf",
+      "date": "2027.01.01",
+      "badge": "CMF · 콘셉트 수상작",
+      "concept": "버블 텍스처 유리(Liuli) 글라스·수공 대나무 헤링본 직조와 항공기 영감 매트 전기도금 외장을 결합한 퓨처 럭셔리 CMF",
+      "news": "체리 산하 EXEED의 X CONCEPT가 2026 국제 CMF 디자인 어워드를 수상했다. 실내는 기포 질감을 살린 반투명 유리(Liuli) 글라스로 따뜻한 빛 확산을 유도하고, 60cm 이상 대나무에서 분리한 1.2mm 스트립을 약 20단계 수작업으로 엮은 헤링본 트림을 랩어라운드 구조로 적용했다. 외장은 차세대 항공기 공력 채널에서 영감을 받은 메탈릭 효과에 고도화된 매트 전기도금 공정을 결합해 은은한 펄 깊이감과 절제된 무광 광택을 구현했다.",
+      "cmfShort": "버블 유리(Liuli) 글라스 · 1.2mm 대나무 헤링본 직조 · 매트 전기도금",
+      "exterior": [
+        "<strong>공력 채널 & 코팅:</strong> 종방향 공력 채널 조형과 항공기 영감 메탈릭·매트 전기도금 마감 결합",
+        "<strong>질감 대비:</strong> 강한 고광택 대신 절제된 매트 광택에 미세한 펄 깊이감을 더해 미래지향적 럭셔리 표현"
+      ],
+      "interior": [
+        "<strong>유리(Liuli) 글라스:</strong> 표면 연마·투과율·기포 질감을 반복 조율해 따뜻한 간접광이 퍼지는 라운지 무드 구현",
+        "<strong>수공 대나무 트림:</strong> 1.2mm 대나무 스트립을 헤링본 패턴으로 약 20단계 수공 직조해 자동차 내장 기준 충족"
+      ],
+      "surface": [
+        "반투명 버블 글라스, 수공 대나무 천연 직조, 무광 전기도금 메탈의 이질 소재 대비"
+      ],
+      "meetingPoint": "반투명 기포 유리의 투과 확산 설계와 1.2mm 수공 대나무 직조 트림의 자동차 내장 내구·양산 전환 가능성 주목",
+      "swatches": [
+        {
+          "name": "Liuli Amber Glow",
+          "color": "#C9A57C"
+        },
+        {
+          "name": "Bamboo Herringbone",
+          "color": "#8E7354"
+        },
+        {
+          "name": "Matte Aero Silver",
+          "color": "#8F969E"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "어워드",
+        "대나무직조",
+        "유리글라스",
+        "매트전기도금"
+      ],
+      "sourceUrl": "https://www.newsfilecorp.com/release/330383/EXEED-X-CONCEPT-Wins-the-2026-International-CMF-Design-Award-Reinforcing-EXEEDs-Vision-of-Future-Luxury"
+    },
+    {
+      "id": "brief-vw-sensara-suede-0101",
+      "brandId": "brief-2027-01",
+      "photos": [
+        {
+          "src": "images/brief/2027-01/vw-sensara-suede.jpg",
+          "tag": "소재",
+          "label": "폭스바겐-Sensara(Meisheng×Carlom 합작) 전략 협약 — 볼프스부르크 본사"
+        }
+      ],
+      "name": "폭스바겐, PFAS 프리 마이크로파이버 스웨이드 ‘Sensara’ 전략 협약",
+      "en": "VOLKSWAGEN × SENSARA MICROFIBRE SUEDE",
+      "category": "cmf",
+      "date": "2027.01.01",
+      "badge": "CMF · 내장 소재 협약",
+      "concept": "EU 폐차 규정(ELV) 대응과 PFAS 전면 배제, 유럽·아시아 수직 계열화 생산망을 갖춘 차세대 자동차 내장 스웨이드",
+      "news": "중국 Meisheng과 포르투갈 Carlom의 합작사 Sensara가 첫 공개 주간에 폭스바겐 볼프스부르크 본사에서 내장 적용 확대를 위한 전략 협약을 체결했다. EU 신폐차규정(2032년 신형식 차량 재활용 플라스틱 최소 15%, 2036년 25%)에 맞춰 4종 제품군 전체를 과불화화합물(PFAS) 프리로 설계했으며, 벨벳처럼 부드러운 고밀도·고내구 질감이 특징이다. 포르투갈 포르투와 중국 사오싱에 걸친 수직 계열화 생산·물류 체계가 핵심 경쟁력으로 꼽혔다.",
+      "cmfShort": "PFAS 프리 · 고밀도 마이크로파이버 스웨이드 · EU ELV 대응",
+      "exterior": [],
+      "interior": [
+        "<strong>촉감 & 내구:</strong> 밀도 높고 내구성 강한 벨벳 질감 마이크로파이버 스웨이드 4종 라인업(부위별 원가·성능 대응)",
+        "<strong>규제 대응:</strong> 전 라인업 PFAS(과불화화합물) 전면 배제 및 EU 재활용 플라스틱 의무화(2032년 15%) 대응"
+      ],
+      "surface": [
+        "소프트 터치 무광 벨벳 마이크로파이버 질감(도어·필러·시트 등 실내 전반 적용 타깃)"
+      ],
+      "meetingPoint": "PFAS 프리·ELV 재활용 규정 대응과 동시에 유럽·아시아 이원 생산망으로 원가·납기를 잡은 소재 밸류체인 사례",
+      "swatches": [
+        {
+          "name": "Sensara Charcoal",
+          "color": "#2E3136"
+        },
+        {
+          "name": "Warm Taupe Suede",
+          "color": "#8E847A"
+        },
+        {
+          "name": "Nordic Slate",
+          "color": "#5C6670"
+        }
+      ],
+      "tags": [
+        "CMF",
+        "폭스바겐",
+        "스웨이드",
+        "PFAS프리",
+        "ELV규정"
+      ],
+      "sourceUrl": "https://innovationintextiles.com/volkswagen-to-explore-new-applications-for-sensara/"
+    }
+  ]
+}
